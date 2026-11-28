@@ -11,7 +11,7 @@ const screenshots = [
     tag: "48H-AUTOPILOT (Berechnung)",
     title: "Lineare Optimierung für die optimale Batterienutzung",
     visible: "Rohdaten für die Steuerung: Optimierte 48h-Lade-/Entladepläne für eine bestmögliche Batterienutzung mit PV-Ertragsprognose, Hausverbrauch, EPEX-Stundenpreisen.",
-    action: "Berechnet alle fünf Minuten neu, wann Solarstrom gespeichert, direkt verbraucht oder zu Spitzenpreisen aus der Batterie eingespeist wird.",
+    action: "Berechnet alle fünf Minuten neu, wann Solarstrom gespeichert, direkt verbraucht oder zu Spitzenpreisen aus der Batterie eingespeist wird. Linopt unterstützt Abriegelung von PV-Strom bei Negativpreisen, kann zudem sogar Peak-Shaving und Bottom-Shaving mit dem Markthandel verbinden.",
     githubUrl: "https://github.com/blappm/pevo/blob/main/src/linopt-battery/linopt-battery.py"
   },
   {
