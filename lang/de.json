@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "title": "PEVO – Open-Source EMS & Batterie-Steuerung"
+  },
+  "nav": {
+    "whatIsEms": "Was ist ein EMS?",
+    "whyPevo": "Warum PEVO?",
+    "whereBetter": "Wo ist PEVO besser?",
+    "ui": "Oberfläche",
+    "hardware": "Hardware",
+    "evcc": "EVCC",
+    "shop": "Shop",
+    "news": "Aktuelles",
+    "contribute": "Mitmachen!",
+    "imprint": "Impressum"
+  },
+  "hero": {
+    "badge": "Open-Source EMS · Kein Abo · 100 % Lokal",
+    "title": "Open-Source EMS & Batterie-Steuerung.",
+    "subtitle": "Lokales Energiemonitoring mit Ertragsvorhersage, prädiktiver Stromhandel 2027, EVCC-Integration und ZEV-Abrechnung – ohne Cloud-Abhängigkeit.",
+    "btnUi": "Oberfläche entdecken",
+    "btnBetter": "Was PEVO besser macht"
+  },
+  "ems": {
+    "title": "Was ist ein EMS – und wozu braucht es das?",
+    "subtitle": "Ein <strong>Energiemanagementsystem (EMS)</strong> ist das zentrale Gehirn deiner Energieanlage – für maximalen Eigenverbrauch und Schutz vor negativen Strompreisen.",
+    "moreTitle": "Mehr als nur Monitoring",
+    "moreP1": "Während Wechselrichter, Batteriespeicher, Wallbox und Wärmepumpe oft nur für sich allein arbeiten, verbindet ein EMS alle Erzeuger und Verbraucher zu einem intelligenten Gesamtsystem.",
+    "moreP2": "Eine App mit bunten Kurven spart noch keinen Strom. Ein echtes EMS greift vorausschauend ein: Es verknüpft Wetterprognosen, aktuelle Verbrauchswerte und Strompreise, um jede Kilowattstunde zum wirtschaftlich besten Zeitpunkt zu nutzen oder zu speichern.",
+    "moreP3": "Brauche ich für ein EMS unbedingt eine Batterie? Nein, aber ein EMS ist mit Batterie einiges effektiver und kann vorübergehende Produktionslücken besser abdecken. Ab 2027 ist ein EMS auch für einen reinen Stringwechselrichter sehr sinnvoll, weil man mit einem EMS eine höhere Einspeisevergütung erreichen kann.",
+    "card1Title": "Prognosebasiertes Batterieladen",
+    "card1Text": "Statt den Speicher schon morgens vollzupumpen, lädt ein EMS idealerweise die Batterie gezielt erst über Mittag, wenn die Solarproduktion am höchsten und die Einspeisevergütung am tiefsten ist – und verhindert so unnötige Abregelungsverluste.",
+    "card2Title": "Schutz vor negativen Einspeisetarifen",
+    "card2Text": "Ab 2027 drohen bei Stromüberschuss im Netz negative Einspeisevergütungen. Ein EMS kann die Wirkleistung der PV-Anlage rechtzeitig abregeln (Nulleinspeisung), während eigene Verbraucher mit günstigem Solarstrom weiter betrieben werden – <strong>unverzichtbar auch ohne Batterie</strong>.",
+    "card3Title": "Dynamische Stromtarife optimal nutzen",
+    "card3Text": "Wenn der Börsenstrompreis im Keller ist oder die Sonne stark scheint, werden E-Auto, Wärmepumpe und Speicher automatisch genau in diese Zeitfenster gelegt. Ein EMS übernimmt hier die automatische Steuerung.",
+    "card4Title": "Lastspitzen vermeiden (Peak Shaving)",
+    "card4Text": "Laufen Wärmepumpe, Wallbox und Haushalt gleichzeitig, drohen teure Leistungsspitzen oder überlastete Hausanschlüsse. Ein EMS koordiniert diese Verbraucher und Speicher intelligent."
+  },
+  "why": {
+    "title": "Warum PEVO entwickelt wurde",
+    "subtitle": "Keine Blackbox, keine laufenden Gebühren – sondern Bewährtes intelligent verknüpft.",
+    "f1Title": "Open-Source, keine Blackbox",
+    "f1Text": "Volle Transparenz über Regeln, Prognosen und Optimierungspläne – offen für Installateure und DIY-Selbstbauer.",
+    "f2Title": "Lokale Daten statt Cloud",
+    "f2Text": "Energiemonitoring und Steuerung laufen komplett lokal ohne Cloudanbindung und ohne laufendes Abo-Modell.",
+    "f3Title": "Das Rad nicht neu erfinden",
+    "f3Text": "<a href=\"#evcc\" target=\"_blank\" class=\"text-info\">EVCC</a> ist integraler Bestandteil von PEVO. Schnittstellen wie die MQTT-Unterstützung sorgen für maximale Integration in bestehende Umgebungen.",
+    "f4Title": "Vollautomatischer Stromhandel",
+    "f4Text": "Vorausschauende 48h-Lade- und Entladepläne (mit linearer Optimierung) für dynamische Stromtarife ab 2027.",
+    "f5Title": "Netzüberwachung On- & Off-Grid",
+    "f5Text": "Lückenlose Überwachung von Netzspannung, Frequenz und AC-Lasten im Netz- sowie im Ersatzstrombetrieb.",
+    "f6Title": "Integrierte ZEV-Abrechnung",
+    "f6Text": "Lastgang-Erfassung und automatische Rechnungsstellung für Zusammenschlüsse zum Eigenverbrauch direkt im System."
+  },
+  "better": {
+    "badge": "Der entscheidende Unterschied",
+    "title": "Was bei PEVO besser gelöst und anders ist als bei anderen EMS",
+    "text": "Spezialaufgaben sind nicht starr einprogrammiert, sondern direkt in das Regelsystem integriert – und lassen sich <strong>zeitlich sowie saisonal</strong> ab- und zuschalten. Auch während den Spezialaufgaben kann klar definiert werden, wie sich alle vom EMS gesteuerten Geräte verhalten, ob sie ein- oder ausgeschaltet werden. <br><br>Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist-Zustands (Nowcasting) unterstützt. Sämtliche Regeln können als Bedingung von der Vorhersage abhängig geschalten werden. Stimmt die Vorhersage nicht mehr, so wird dann die Regel übersprungen.",
+    "ex1Title": "Beispiel: Batterie Tiefentladeschutz in der Nacht",
+    "ex1Text": "Verhindert ineffiziente Kleinst-Entladungen und schützt die Batterie gezielt in Schwachlastzeiten.",
+    "ex2Title": "Beispiel: Batterie-Synchronisations Regelset",
+    "ex2Text": "Automatische Kalibrierungsladung im Niedertarif nach 30 Tagen ohne 100% Aufladung.",
+    "ex3Title": "Beispiel: Saisonal unterschiedliche Batterie-Ladestände (Sommer / Winter)",
+    "ex3Text": "Automatische Anpassung von Tagesende- und Notstrom-Reserven je nach Jahreszeit.",
+    "ex4Title": "Beispiel: Stromhandel mit Batterieunterstützung",
+    "ex4Text": "Aktive Lade-/Entladepläne für dynamische Tarife, aber nur während ertragsreichen Monaten",
+    "ex5Title": "Beispiel: Nulleinspeisung bei negativen Strompreisen",
+    "ex5Text": "Die Einspeisung am Netzeinspeisepunkt wird auf Null Watt begrenzt, eigene Geräte können immer noch mit PV-Strom betrieben werden.",
+    "ex6Title": "Beispiel: Peakshave der Bezugsleistung",
+    "ex6Text": "Die Batterie wird nur dann entladen, wenn am Netzbezugspunkt eine definierte Bezugsleistung überschritten wird."
+  },
+  "surface": {
+    "title": "Einblicke in die Oberfläche",
+    "subtitle": "Wir legen Wert auf eine funktionale, aufgeräumte Benutzeroberfläche. Die Verwaltung der Einstellungen, Regeln und Regelgruppen ist in PEVO konsequent auf Komfort ausgelegt:",
+    "li1": "<strong class=\"text-dark\">Struktur:</strong> Durchgängig mehrstufig ausklappbare Menüsteuerung.",
+    "li2": "<strong class=\"text-dark\">Flexibilität:</strong> Bestehende Regeln inklusive aller Optionen kopieren und per Drag-and-Drop sortieren.",
+    "li3": "<strong class=\"text-dark\">Direktzugriff:</strong> Regelgruppen erstellen und auf dem Startbildschirm bequem als Ein-/Ausschalter nutzen.",
+    "li4": "<strong class=\"text-dark\">Transparenz:</strong> Sämtliche Regel-Konfiguration liegt auf dem PEVO-Server im übersichtlichen YAML-Format vor – jederzeit direkt im Klartext lesbar und nachvollziehbar."
+  },
+  "hw": {
+    "badge": "Kompatibilität & Schnittstellen",
+    "title": "Hardware-Support & Plugins",
+    "subtitle": "PEVO unterstützt gängige Industriestandards und bietet dedizierte Plugins für Wechselrichter und Smart-Meter – modular erweiterbar durch die Community.",
+    "c1Badge": "Schnittstellen",
+    "c1Title": "Protokoll-Unterstützung",
+    "c1Li1": "<strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong>",
+    "c1Li2": "<strong>Modbus-RTU</strong> direkt bis zu vier seriellen USB-RS485 Adaptern auf verschiedenen Bus-Systemen",
+    "c1Li3": "Integrierter <strong>Modbus-TCP-Proxy</strong>",
+    "c1Li4": "Erweiterbar auf bis zu <strong>127 Buslinien</strong> via USB-Hub",
+    "c2Badge": "Wechselrichter",
+    "c2Title": "Wechselrichter-Plugins",
+    "c2Supported": "Bereits unterstützt:",
+    "c2Li1": "Komplette <strong>Sofar Solar</strong> WR-Palette (String- &amp; Hybrid-Wechselrichter)",
+    "c2Planned": "In Planung:",
+    "c2LiMore": "SolarEdge & weitere",
+    "c3Badge": "Zähler/Messung & Schalter",
+    "c3Title": "Messung-/Relais Plugins",
+    "c3Text": "Unterstützte Zähler/Relais für Produktion, Import/Export und Verbrauch:",
+    "c3Li1": "<strong>Shelly 3EM + Relais</strong> (Gen 2)",
+    "c3Li2": "<strong>Shelly 3 Pro + Relais Zusatz</strong> (Gen 3)",
+    "c3Li3": "<strong>Shelly Relais Pro</strong> (Gen 3)",
+    "c3Li4": "<strong>Chint DTSU 666</strong>",
+    "c3Li5": "<strong>Eastron SDM 630 RTU</strong> (MID-zugelassen)",
+    "evccNote": "<strong>Wallboxen &amp; E-Autos:</strong> Über das integrierte <a href=\"#evcc\" class=\"text-primary text-decoration-none fw-semibold\">EVCC</a> werden zusätzlich hunderte Wallboxen und Fahrzeuge direkt unterstützt. Dein Gerät fehlt? Im Bereich <a href=\"#mitmachen\" class=\"text-primary text-decoration-none fw-semibold\">Mitmachen</a> erfährst du, wie du eigene Plugins beisteuern kannst.",
+    "evccBtn": "Eigenes Plugin entwickeln"
+  },
+  "evcc": {
+    "badge": "Nahtlose Wallbox-Steuerung",
+    "title": "EVCC und PEVO - ein Dreamteam",
+    "text": "EVCC ist bei PEVO zwar immer mit dabei, muss aber nicht zwingend verwendet werden. Das Besondere an der Architektur: <strong>PEVO agiert als virtueller Wechselrichter und Smart-Meter für <a href=\"https://evcc.io\">EVCC</a>.</strong> Statt dass beide Systeme parallel und unkoordiniert auf deine Hardware zugreifen, bildet PEVO die zentrale Datendrehscheibe.<br><br>EVCC kann zum Ausprobieren mit einem temporären Lizenztoken betrieben werden, für den Dauergebrauch empfehlen wir den Kauf eines Supportokens direkt bei EVCC.",
+    "f1Title": "Keine Modbus-Kollisionen",
+    "f1Text": "PEVO liest Wechselrichter, Batterie und Zähler zentral aus und stellt die Werte sauber gebündelt für EVCC bereit.",
+    "f2Title": "Intelligente Batterie-Priorisierung",
+    "f2Text": "Über den virtuellen Wechselrichter steuert PEVO gezielt, ob PV-Überschuss zuerst ins Auto oder in den Hausspeicher fliesst – abgestimmt auf deine Regeln und Strompreise.",
+    "f3Title": "Sofort einsatzbereit & volle Wallbox-Vielfalt",
+    "f3Text": "Profitiere direkt ab Werk von hunderten unterstützten Wallboxen und Fahrzeug-Schnittstellen aus dem EVCC-Ökosystem – ganz ohne doppelte Konfiguration.",
+    "archBadge": "System-Architektur",
+    "archTitle": "So arbeiten PEVO & EVCC zusammen",
+    "l1Title": "1. Physische Anlage",
+    "l1Sub": "PV-Wechselrichter · Batteriespeicher · Smart-Meter",
+    "l2Title": "2. PEVO EMS (Zentrale Steuerung)",
+    "l2Sub": "Agierender „Virtueller Wechselrichter“",
+    "l2Desc": "48h-Prognose · Regelwerk · Batterie-Management",
+    "arrow2": "Virtuelle Produktionsangabe via MQTT",
+    "l3Title": "3. Integriertes EVCC (immer dabei)",
+    "l3Sub": "Wallboxen · E-Autos · Phasenumschaltung · SOC-Abfrage"
+  },
+  "shop": {
+    "badge": "Empfehlung & Bezug",
+    "title": "PEVO Shop",
+    "subtitle": "Du kannst PEVO auf eigener Hardware betreiben – oder dir unsere bewährten, getesteten Komponenten direkt sichern.",
+    "sourceSolaar": "Bezug über die <a href=\"http://solaar.ch\">SolAar Genossenschaft</a>",
+    "p1Badge": "Komplett-Set",
+    "p1Price": "250 CHF <small class=\"text-muted-pevo fw-normal fs-6\">+ MwSt + Versand</small>",
+    "p1Title": "PEVO Hardware-Einheit, fertig im Gehäuse montiert",
+    "p1Text": "Leistungsfähige Hardware inklusive integrierter USV-Absicherung bei Stromausfall, (auch für EVCC und Homeassistant geeignet).",
+    "p1Li1": "Raspberry Pi 4B (3 GB RAM)",
+    "p1Li2": "Joy-IT Strompi 3 Aufsteckmodul",
+    "p1Li3": "Joy-IT Strompi-Spezial-Gehäuse mit Lüfter",
+    "p1Li4": "StromPi USV & LiFePo4-Batterie 1000mA",
+    "p1Li5": "3A V5 Netzteil (Standalone oder Hutschiene)",
+    "p1Li6": "MicroUSB- & Netzwerk-Eckkabel",
+    "p1Li7": "Achtung: Ohne SD-Karte",
+    "p1Stock": ">25 Stk. auf Lager",
+    "p2Badge": "Schnittstelle",
+    "p2Price": "5 CHF <small class=\"text-muted-pevo fw-normal fs-6\">+ MwSt + Versand</small>",
+    "p2Title": "USB-RS485 Adapter (Modbus RTU)",
+    "p2Text": "Für die direkte serielle Anbindung von Wechselrichtern, Smart-Metern oder Wärmepumpen:",
+    "p2Li1": "Direktanschluss per USB",
+    "p2Li2": "Bis zu 4 Adapter direkt ohne USB-Hub",
+    "p2Li3": "Autostart der Adapter via Modbus-TCP-Proxy",
+    "p2Li4": "Erweiterbar auf max. 127 Buslinien via USB-Hub",
+    "p2Stock": ">20 Stk. auf Lager",
+    "p3Badge": "Kiosk-Display",
+    "p3Price": "100 CHF <small class=\"text-muted-pevo fw-normal fs-6\">+ MwSt + Versand</small>",
+    "p3Title": "Samsung Public Display QB24C (24\")",
+    "p3Text": "Professionelles 24-Zoll-Display für die dauerhafte Visualisierung des PEVO Kiosk-Modus:",
+    "p3Li1": "Kompaktes 24-Zoll-Format für Technikräume, Eingangsbereiche, Empfangsräume oder für Schulen/öffentliche Gebäude",
+    "p3Li2": "Inkl. Wandhalterung",
+    "p3Li3": "Ideal für das PEVO Echtzeit-Dashboard",
+    "p3Li4": "Ausgelegt für den zuverlässigen Dauerbetrieb (16/7)",
+    "p3Li5": "WIFI- und Ethernet Support",
+    "p3Li6": "Sechsstelliger PIN-Schutz gegen Manipulation",
+    "p3Stock": "28 Stk. auf Lager. (Sonderpreis, nur solange Vorrat)"
+  },
+  "news": {
+    "title": "Aktuelles & Releases",
+    "subtitle": "Neuigkeiten aus der Entwicklung, Integrationen und Termine.",
+    "githubBtn": "Alle Updates auf GitHub →"
+  },
+  "contrib": {
+    "badge": "Open-Source & Community",
+    "title": "Mitmachen bei PEVO",
+    "subtitle": "PEVO lebt vom Austausch zwischen Entwicklern, Installateuren und Selbstbauern. Egal ob mit Code, Fehlerberichten oder Erfahrung aus der Praxis – jeder Beitrag bringt das Projekt weiter.",
+    "c1Title": "Plugins & Entwicklung",
+    "c1Text": "Du möchtest neue <strong>Plugins für Wechselrichter, Batteriespeicher oder Smart-Meter</strong> entwickeln? Reiche deine Erweiterungen per Pull-Request ein oder werde direkt Contributor im Projekt.",
+    "c2Title": "Fehler melden & verbessern",
+    "c2Text": "Du hast einen Bug entdeckt, einen Edge-Case gefunden oder eine Idee zur Optimierung? Melde deine Beobachtungen oder schicke uns direkt einen Fix per <strong>Pull-Request</strong>.",
+    "c3Title": "Support-Forum & Erfahrung",
+    "c3Text": "Für das <strong>geplante Support-Forum</strong> suchen wir engagierte Anwender, die ihr Wissen teilen und andere Nutzer bei Einrichtung, Regeln und Fragen unterstützen.",
+    "contactTitle": "Du möchtest Contributor werden oder im Support mithelfen?",
+    "contactText": "Schreib mir gerne direkt eine kurze Nachricht – ich freue mich über jeden Austausch und Unterstützung rund um PEVO."
+  },
+  "legal": {
+    "impTitle": "Impressum",
+    "impResp": "<strong>Verantwortlich für den Inhalt dieser Webseite:</strong><br>Martin Blapp<br>Allmendstrasse 64<br>4612 Wangen b. Olten, Schweiz",
+    "impContact": "<strong>Kontakt:</strong><br>E-Mail: <a href=\"mailto:martin.blapp@nashire.com\">martin.blapp@nashire.com</a>",
+    "impSales": "<strong>Hardware-Vertrieb / Shop-Abwicklung:</strong><br>SolAar Genossenschaft<br>Allmendstrasse 64<br>4612 Wangen b. Olten, Schweiz",
+    "impSalesMail": "E-Mail: <a href=\"mailto:kontakt@solaar.ch\">kontakt@solaar.ch</a>",
+    "impLicense": "<strong>Open-Source-Lizenz:</strong><br>Der Quellcode von PEVO ist lizenziert unter der <strong>BSD-3-Clause-Lizenz</strong> (3-Klausel-BSD-Lizenz). Die Nutzung, Veränderung und Weiterverbreitung ist im Rahmen der Lizenzbedingungen frei gestattet. PEVO enthält zudem weitere OpenSource-Software mit anderen, unterschiedlichen Lizenzen, welche unverändert gelten.",
+    "impDisclaimer": "<strong>Haftungsausschluss:</strong><br>Die Inhalte dieser Webseite wurden mit grösster Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte sowie für externe Links wird keine Gewähr übernommen. PEVO ist ein Open-Source-Projekt; die Nutzung der Software erfolgt auf eigene Verantwortung.",
+    "privTitle": "Datenschutzerklärung",
+    "priv1": "<strong>1. Grundsatz (100 % Lokal):</strong><br>Der Schutz Ihrer Privatsphäre ist uns wichtig. Die PEVO-Software selbst arbeitet vollständig lokal auf Ihrer eigenen Hardware und überträgt keinerlei Energiedaten in eine Cloud. Ein Internet-Anschluss wird von PEVO nur dazu benötigt, Wetter-Daten herunterzuladen, damit Vorhersagen zu der PV-Produktion gemacht werden können oder um dynamische Day-Ahead-Tarife abzufragen (Quelle EPXCH-Tarif: <a href=\"https://energy-charts.info\">energy-charts.info</a>, derzeitiger verwendeter Wetterdienst-Anbieter: <a href=\"https://open-meteo.com\">open-meteo.com</a>)",
+    "priv2": "<strong>2. Besuch dieser Webseite:</strong><br>Beim Aufrufen dieser Webseite (pevo.io) werden durch den Hosting-Provider automatisch technische Server-Logfiles (IP-Adresse, Datum, Uhrzeit, Browser-Typ) erfasst, um den sicheren Betrieb zu gewährleisten. Diese Webseite verwendet keine Tracking-Cookies und keine Analyse-Tools von Drittanbietern.",
+    "priv3": "<strong>3. Kontaktaufnahme & Shop-Anfragen:</strong><br>Bei einer Kontaktaufnahme per E-Mail werden Ihre Angaben zwecks Bearbeitung der Anfrage gespeichert und nicht ohne Ihre Einwilligung an unbeteiligte Dritte weitergegeben. Erfolgt eine Hardware-Bestellung über die SolAar Genossenschaft, werden die für Lieferung und Rechnungsstellung erforderlichen Daten zweckgebunden an diese sowie an beteiligte Versanddienstleister übermittelt.",
+    "priv4": "<strong>4. Ihre Rechte (nach Schweizer DSG):</strong><br>Sie haben im Rahmen des geltenden Datenschutzrechts jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer bei uns gespeicherten personenbezogenen Daten."
+  },
+  "footer": {
+    "copy": "PEVO – Open-Source EMS & Batterie-Steuerung",
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung"
+  },
+  "ui": {
+    "fullscreenBadge": "Vollbild",
+    "fullscreenBtn": "Screenshot im Vollbild öffnen",
+    "githubBtn": "Sourcecode auf GitHub öffnen",
+    "visibleLabel": "Sichtbar:",
+    "actionLabel": "Funktion:",
+    "lbHint": "ESC zum Schliessen · Pfeiltasten zum Blättern"
+  },
+  "screenshots": [
+    {
+      "file": "img/screenshot-1.png",
+      "tag": "ECHTZEIT-MONITORING",
+      "title": "Dashboard und Schaltfläche",
+      "visible": "Animierter Energiefluss zwischen PV-Strings, Batterie, Hausverbrauch und Netz. Anzeige und Schaltfläche der Regelgruppen/Features.",
+      "action": "Überwacht alle Leistungsflüsse alle 2-3 Sekunden und stellt die wichtigsten Kennzahlen dar. Regelgruppen lassen sich auf dem unteren Teil des Dashboards ganz simpel ein- und ausschalten."
+    },
+    {
+      "file": "img/screenshot-8.png",
+      "tag": "48H-AUTOPILOT (Berechnung)",
+      "title": "Lineare Optimierung für die optimale Batterienutzung",
+      "visible": "Rohdaten für die Steuerung: Optimierte 48h-Lade-/Entladepläne für eine bestmögliche Batterienutzung mit PV-Ertragsprognose, Hausverbrauch, EPEX-Stundenpreisen.",
+      "action": "Berechnet alle fünf Minuten neu (Stunden- oder viertelstundenweise), wann Solarstrom gespeichert, direkt verbraucht oder zu bestmöglichen Preisen aus der Batterie ins Netz eingespeist wird. Linopt unterstützt auch Abriegelung von PV-Strom bei Negativpreisen, kann zudem sogar Peak-Shaving/Bottom-Shaving des Lastprofils mit dem Markthandel verbinden."
+    },
+    {
+      "file": "img/screenshot-2.png",
+      "tag": "48H-AUTOPILOT (Visualisierung)",
+      "title": "Darstellung eines oder mehrerer 48h-Lade-/Entladepläne",
+      "visible": "Visualisierung: Optimierte 48h-Lade-/Entladepläne für eine bestmögliche Batterienutzung mit PV-Ertragsprognose, Hausverbrauch, EPEX-Stundenpreisen.",
+      "action": "Stellt einen oder mehrere Lade-/Entladepläne für die nächsten 48 Stunden grafisch dar, ideal auch für Simulationen zwischen verschiedenen Batterie-Grössen oder Vergleiche zwischen den Ladeplänen mit anderen minimalen Rest-SOCs."
+    },
+    {
+      "file": "img/screenshot-3.png",
+      "tag": "REGELWERK",
+      "title": "Priorisierte EMS-Steuerung",
+      "visible": "Priorisierte Regelverwaltung mit 20 Bedingungen und 13 Aktionen.",
+      "action": "Wertet Regeln der Reihenfolge nach aus bis eine passt – per Drag-and-Drop sortierbar und als Gruppen schaltbar."
+    },
+    {
+      "file": "img/screenshot-4.png",
+      "tag": "NETZANALYSE",
+      "title": "Netz-Monitoring On-Grid & Off-Grid",
+      "visible": "Spannungsverlauf L1–L3 in Volt sowie Tabelle mit aktuellen, maximalen und minimalen Werten für Strom und Frequenz.",
+      "action": "Zeigt Netzschwankungen im Netz- und Ersatzstrombetrieb, ideal bei der Fehlersuche nach Abschaltungen."
+    },
+    {
+      "file": "img/screenshot-5.png",
+      "tag": "TARIFE",
+      "title": "Tarif-Engine",
+      "visible": "Zeitfenster für die jeweiligen Tarife, Feiertagsregeln, Marktprämien",
+      "action": "Tarifverwaltung für manuelle oder dynamische Tarife bei Strom-Import, Export und Netz. Es können Tarife und Tarifzeiten mutiert oder neu erfasst werden."
+    },
+    {
+      "file": "img/screenshot-6.png",
+      "tag": "ZEV",
+      "title": "ZEV-Abrechnung",
+      "visible": "Abrechnungstool für ZEV-Teilnehmer.",
+      "action": "Erstellt ZEV-Abrechnungen auf Basis von erfassten MID-Zählerdaten."
+    },
+    {
+      "file": "img/screenshot-9.png",
+      "tag": "KONFIGURATION",
+      "title": "Elegante Geräte-Auswahl",
+      "visible": "Verfügbare Geräte im lokalen Ethernet. Die rot markierten Einträge sind vom Modbus-RTU Proxy, es sind also zwei RS485 Sticks in diesem PEVO-Setup eingesteckt",
+      "action": "Scannt das lokale Netz und stellt die gefundene Geräte sichtbar dar."
+    },
+    {
+      "file": "img/screenshot-7.png",
+      "tag": "MONITORING",
+      "title": "Externer Energie-Monitor",
+      "visible": "Externer Full-Screen Energie-Monitor",
+      "action": "Zeigt das Echtzeit-Dashboard mit Ertrags- und Bezugsprognose und effektivem Ertrag/Bezug auf einen zusätzlichen HTTP-Port für den Kiosk-Modus auf Präsentation-Displays"
+    }
+  ],
+  "newsItems": [
+    {
+      "date": "September 2026",
+      "category": "Autopilot",
+      "title": "Automatische Steuerung (Autopilot) bereit für die dynamischen EPEX-Tarife",
+      "text": "Nach einer intensiven Testphase mit Tests von diversen Edge-Cases ist die vollautomatische Batteriesteuerung nun einsatzbereit. Ein Laden der Batterie mit Netzstrom ist nicht vorgesehen, Entladen von Batteriestrom ins Netz ist möglich."
+    },
+    {
+      "date": "Oktober 2026",
+      "category": "Integration",
+      "title": "ZEV-Abrechnung",
+      "text": "Lastgangdaten von MID-Zählern werden direkt verarbeitet – inklusive PDF-Rechnungserstellung per Klick. PV-Strom und Strom aus der Batterie können unterschiedlich bepreist werden.<br><br> Beispiel für eine generierte <a href='pdf/ZEV_Rechnung_Einlegerwohnung_0bb432f8-7fe9-11f0-905d-8bbc69c02d0d_Q4_2026_prov.pdf'>ZEV-Rechnung</a>"
+    },
+    {
+      "date": "28.11.2026",
+      "category": "Selbstbauertagung",
+      "title": "PEVO wird an der Selbstbauertagung in Olten offiziell vorgestellt.",
+      "text": "<a href='https://vese.ch'>Link zur Tagung</a>"
+    }
+  ]
+}

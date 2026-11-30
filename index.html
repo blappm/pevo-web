@@ -28,37 +28,45 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto gap-3">
-          <li class="nav-item"><a class="nav-link" href="#was-ist-ein-ems">Was ist ein EMS?</a></li>
-          <li class="nav-item"><a class="nav-link" href="#warum">Warum PEVO?</a></li>
-          <li class="nav-item"><a class="nav-link" href="#besser">Wo ist PEVO besser?</a></li>
-          <li class="nav-item"><a class="nav-link" href="#oberflaeche">Oberfläche</a></li>
-          <li class="nav-item"><a class="nav-link" href="#hardware-support">Hardware</a></li>
-          <li class="nav-item"><a class="nav-link" href="#evcc">EVCC</a></li>
-          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
-          <li class="nav-item"><a class="nav-link" href="#aktuelles">Aktuelles</a></li>
-          <li class="nav-item"><a class="nav-link" href="#mitmachen">Mitmachen!</a></li>
-          <li class="nav-item"><a class="nav-link" href="#rechtliches">Impressum</a></li>
-          <li class="nav-item"><a class="btn btn-outline-primary btn-sm mt-1" href="https://github.com/blappm/pevo" target="_blank">GitHub</a></li>
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+          <li class="nav-item"><a class="nav-link" href="#was-ist-ein-ems" data-i18n="nav.whatIsEms">Was ist ein EMS?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#warum" data-i18n="nav.whyPevo">Warum PEVO?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#besser" data-i18n="nav.whereBetter">Wo ist PEVO besser?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#oberflaeche" data-i18n="nav.ui">Oberfläche</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hardware-support" data-i18n="nav.hardware">Hardware</a></li>
+          <li class="nav-item"><a class="nav-link" href="#evcc" data-i18n="nav.evcc">EVCC</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop" data-i18n="nav.shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aktuelles" data-i18n="nav.news">Aktuelles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mitmachen" data-i18n="nav.contribute">Mitmachen!</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rechtliches" data-i18n="nav.imprint">Impressum</a></li>
+          <li class="nav-item dropdown ms-lg-2" id="langSwitcher">
+            <a class="btn btn-outline-secondary btn-sm dropdown-toggle" href="#" role="button" id="currentLangBtn" data-bs-toggle="dropdown" aria-expanded="false">
+              DE
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="currentLangBtn" style="min-width: 4.5rem;">
+              <li><a class="dropdown-item lang-link active" href="#" data-lang="de">DE</a></li>
+              <li><a class="dropdown-item lang-link" href="#" data-lang="en">EN</a></li>
+              <li><a class="dropdown-item lang-link" href="#" data-lang="fr">FR</a></li>
+              <li><a class="dropdown-item lang-link" href="#" data-lang="it">IT</a></li>
+            </ul>
+          </li>
         </ul>
       </div>
     </div>
   </nav>
-
-
   <!-- Hero -->
   <header class="hero-section py-5">
     <div class="container py-lg-4">
       <div class="row align-items-center g-5">
         <div class="col-lg-5">
-          <span class="badge bg-primary mb-3">Open-Source EMS · Kein Abo · 100 % Lokal</span>
-          <h1 class="display-5 fw-bold mb-3">Open-Source EMS &amp; Batterie-Steuerung.</h1>
-          <p class="lead text-secondary mb-4">
+          <span class="badge bg-primary mb-3" data-i18n="hero.badge">Open-Source EMS · Kein Abo · 100 % Lokal</span>
+          <h1 class="display-5 fw-bold mb-3" data-i18n="hero.title">Open-Source EMS &amp; Batterie-Steuerung.</h1>
+          <p class="lead text-secondary mb-4" data-i18n="hero.subtitle">
             Lokales Energiemonitoring mit Ertragsvorhersage, prädiktiver Stromhandel 2027, EVCC-Integration und ZEV-Abrechnung – ohne Cloud-Abhängigkeit.
           </p>
           <div class="d-flex flex-wrap gap-3">
-            <a href="#oberflaeche" class="btn btn-primary btn-lg">Oberfläche entdecken</a>
-            <a href="#besser" class="btn btn-outline-secondary btn-lg">Was PEVO besser macht</a>
+            <a href="#oberflaeche" class="btn btn-primary btn-lg" data-i18n="hero.btnUi">Oberfläche entdecken</a>
+            <a href="#besser" class="btn btn-outline-secondary btn-lg" data-i18n="hero.btnBetter">Was PEVO besser macht</a>
           </div>
         </div>
         <div class="col-lg-7">
@@ -77,8 +85,8 @@
   <div class="container py-3">
     <div class="row justify-content-center text-center mb-5">
       <div class="col-lg-8">
-        <h2 class="h2 fw-bold mb-3">Was ist ein EMS – und wozu braucht es das?</h2>
-        <p class="text-muted-pevo mb-0">
+        <h2 class="h2 fw-bold mb-3" data-i18n="ems.title">Was ist ein EMS – und wozu braucht es das?</h2>
+        <p class="text-muted-pevo mb-0" data-i18n-html="ems.subtitle">
           Ein <strong>Energiemanagementsystem (EMS)</strong> ist das zentrale Gehirn deiner Energieanlage – für maximalen Eigenverbrauch und Schutz vor negativen Strompreisen.
         </p>
       </div>
@@ -94,25 +102,24 @@
         </div>
       </div>
       <div class="col-lg-5">
-        <h3 class="h4 fw-bold mb-3">Mehr als nur Monitoring</h3>
-        <p class="text-muted-pevo mb-3">
+        <h3 class="h4 fw-bold mb-3" data-i18n="ems.moreTitle">Mehr als nur Monitoring</h3>
+        <p class="text-muted-pevo mb-3" data-i18n="ems.moreP1">
           Während Wechselrichter, Batteriespeicher, Wallbox und Wärmepumpe oft nur für sich allein arbeiten, verbindet ein EMS alle Erzeuger und Verbraucher zu einem intelligenten Gesamtsystem.
         </p>
-        <p class="text-muted-pevo mb-0">
+        <p class="text-muted-pevo mb-0" data-i18n="ems.moreP2">
           Eine App mit bunten Kurven spart noch keinen Strom. Ein echtes EMS greift vorausschauend ein: Es verknüpft Wetterprognosen, aktuelle Verbrauchswerte und Strompreise, um jede Kilowattstunde zum wirtschaftlich besten Zeitpunkt zu nutzen oder zu speichern.
         </p><br>
-        <p class="text-muted-pevo mb-0">
+        <p class="text-muted-pevo mb-0" data-i18n="ems.moreP3">
           Brauche ich für ein EMS unbedingt eine Batterie? Nein, aber ein EMS ist mit Batterie einiges effektiver und kann vorübergehende Produktions- lücken besser abdecken. Ab 2027 ist ein EMS auch für einen reinen Stringwechselrichter sehr sinnvoll, weil man mit einem EMS eine höhere Einspeisevergütung erreichen kann.
         </p>
       </div>
     </div>
-
     <!-- 4 Kernargumente -->
     <div class="row g-4">
       <div class="col-md-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h3 class="h5 fw-bold mb-2 text-primary">Prognosebasiertes Batterieladen</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2 text-primary" data-i18n="ems.card1Title">Prognosebasiertes Batterieladen</h3>
+          <p class="text-muted-pevo mb-0" data-i18n="ems.card1Text">
             Statt den Speicher schon morgens vollzupumpen, lädt ein EMS idealerweise die Batterie gezielt erst über Mittag, wenn die Solarproduktion am höchsten und die Einspeisevergütung am tiefsten ist – und verhindert so unnötige Abregelungsverluste.
           </p>
         </div>
@@ -120,8 +127,8 @@
 
       <div class="col-md-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h3 class="h5 fw-bold mb-2 text-primary">Schutz vor negativen Einspeisetarifen</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2 text-primary" data-i18n="ems.card2Title">Schutz vor negativen Einspeisetarifen</h3>
+          <p class="text-muted-pevo mb-0" data-i18n-html="ems.card2Text">
             Ab 2027 drohen bei Stromüberschuss im Netz negative Einspeisevergütungen. Ein EMS kann die Wirkleistung der PV-Anlage rechtzeitig abregeln (Nulleinspeisung), während eigene Verbraucher mit günstigem Solarstrom weiter betrieben werden – <strong>unverzichtbar auch ohne Batterie</strong>.
           </p>
         </div>
@@ -129,8 +136,8 @@
 
       <div class="col-md-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h3 class="h5 fw-bold mb-2 text-primary">Dynamische Stromtarife optimal nutzen</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2 text-primary" data-i18n="ems.card3Title">Dynamische Stromtarife optimal nutzen</h3>
+          <p class="text-muted-pevo mb-0" data-i18n="ems.card3Text">
             Wenn der Börsenstrompreis im Keller ist oder die Sonne stark scheint, werden E-Auto, Wärmepumpe und Speicher automatisch genau in diese Zeitfenster gelegt. Ein EMS übernimmt hier die automatische Steuerung.
           </p>
         </div>
@@ -138,8 +145,8 @@
 
       <div class="col-md-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h3 class="h5 fw-bold mb-2 text-primary">Lastspitzen vermeiden (Peak Shaving)</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2 text-primary" data-i18n="ems.card4Title">Lastspitzen vermeiden (Peak Shaving)</h3>
+          <p class="text-muted-pevo mb-0" data-i18n="ems.card4Text">
             Laufen Wärmepumpe, Wallbox und Haushalt gleichzeitig, drohen teure Leistungsspitzen oder überlastete Hausanschlüsse. Ein EMS koordiniert diese Verbraucher und Speicher intelligent.
           </p>
         </div>
@@ -153,16 +160,16 @@
   <section id="warum" class="py-5 section-soft">
     <div class="container py-lg-4">
       <div class="text-center mb-5">
-        <h2 class="fw-bold">Warum PEVO entwickelt wurde</h2>
-        <p class="text-secondary">Keine Blackbox, keine laufenden Gebühren – sondern Bewährtes intelligent verknüpft.</p>
+        <h2 class="fw-bold" data-i18n="why.title">Warum PEVO entwickelt wurde</h2>
+        <p class="text-secondary" data-i18n="why.subtitle">Keine Blackbox, keine laufenden Gebühren – sondern Bewährtes intelligent verknüpft.</p>
       </div>
       <div class="row g-4 g-lg-5">
         <div class="col-md-6 col-lg-4">
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Open-Source, keine Blackbox</h3>
-              <p class="text-secondary mb-0">Volle Transparenz über Regeln, Prognosen und Optimierungspläne – offen für Installateure und DIY-Selbstbauer.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f1Title">Open-Source, keine Blackbox</h3>
+              <p class="text-secondary mb-0" data-i18n="why.f1Text">Volle Transparenz über Regeln, Prognosen und Optimierungspläne – offen für Installateure und DIY-Selbstbauer.</p>
             </div>
           </div>
         </div>
@@ -170,8 +177,8 @@
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Lokale Daten statt Cloud</h3>
-              <p class="text-secondary mb-0">Energiemonitoring und Steuerung laufen komplett lokal ohne Cloudanbindung und ohne laufendes Abo-Modell.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f2Title">Lokale Daten statt Cloud</h3>
+              <p class="text-secondary mb-0" data-i18n="why.f2Text">Energiemonitoring und Steuerung laufen komplett lokal ohne Cloudanbindung und ohne laufendes Abo-Modell.</p>
             </div>
           </div>
         </div>
@@ -179,8 +186,8 @@
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Das Rad nicht neu erfinden</h3>
-              <p class="text-secondary mb-0"><a href="#evcc" target="_blank" class="text-info">EVCC</a> ist integraler Bestandteil von PEVO. Schnittstellen wie die MQTT-Unterstützung sorgen für maximale Integration in bestehende Umgebungen.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f3Title">Das Rad nicht neu erfinden</h3>
+              <p class="text-secondary mb-0" data-i18n-html="why.f3Text"><a href="#evcc" target="_blank" class="text-info">EVCC</a> ist integraler Bestandteil von PEVO. Schnittstellen wie die MQTT-Unterstützung sorgen für maximale Integration in bestehende Umgebungen.</p>
             </div>
           </div>
         </div>
@@ -188,8 +195,8 @@
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Vollautomatischer Stromhandel</h3>
-              <p class="text-secondary mb-0">Vorausschauende 48h-Lade- und Entladepläne (mit linearer Optimierung) für dynamische Stromtarife ab 2027.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f4Title">Vollautomatischer Stromhandel</h3>
+              <p class="text-secondary mb-0" data-i18n="why.f4Text">Vorausschauende 48h-Lade- und Entladepläne (mit linearer Optimierung) für dynamische Stromtarife ab 2027.</p>
             </div>
           </div>
         </div>
@@ -197,8 +204,8 @@
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Netzüberwachung On- &amp; Off-Grid</h3>
-              <p class="text-secondary mb-0">Lückenlose Überwachung von Netzspannung, Frequenz und AC-Lasten im Netz- sowie im Ersatzstrombetrieb.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f5Title">Netzüberwachung On- &amp; Off-Grid</h3>
+              <p class="text-secondary mb-0" data-i18n="why.f5Text">Lückenlose Überwachung von Netzspannung, Frequenz und AC-Lasten im Netz- sowie im Ersatzstrombetrieb.</p>
             </div>
           </div>
         </div>
@@ -206,23 +213,22 @@
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             <div>
-              <h3 class="h5 fw-bold mb-1">Integrierte ZEV-Abrechnung</h3>
-              <p class="text-secondary mb-0">Lastgang-Erfassung und automatische Rechnungsstellung für Zusammenschlüsse zum Eigenverbrauch direkt im System.</p>
+              <h3 class="h5 fw-bold mb-1" data-i18n="why.f6Title">Integrierte ZEV-Abrechnung</h3>
+              <p class="text-secondary mb-0" data-i18n="why.f6Text">Lastgang-Erfassung und automatische Rechnungsstellung für Zusammenschlüsse zum Eigenverbrauch direkt im System.</p>
             </div>
           </div>
         </div>
       </div>
     </div>
   </section>
-
   <!-- Was ist bei PEVO anders als bei anderen EMS? (Folien 7 & 8) -->
   <section id="besser" class="py-5 stat-bar border-top">
     <div class="container py-lg-3">
       <div class="row align-items-center g-4">
         <div class="col-lg-5">
-          <span class="badge bg-warning text-dark mb-2">Der entscheidende Unterschied</span>
-          <h2 class="fw-bold mb-3">Was bei PEVO besser gelöst und anders ist als bei anderen EMS</h2>
-          <p class="text-secondary mb-0">
+          <span class="badge bg-warning text-dark mb-2" data-i18n="better.badge">Der entscheidende Unterschied</span>
+          <h2 class="fw-bold mb-3" data-i18n="better.title">Was bei PEVO besser gelöst und anders ist als bei anderen EMS</h2>
+          <p class="text-secondary mb-0" data-i18n-html="better.text">
             Spezialaufgaben sind nicht starr einprogrammiert, sondern direkt in das Regelsystem integriert – und lassen sich <strong>zeitlich sowie saisonal</strong> ab- und zuschalten. Auch während den Spezialaufgaben kann klar definiert werden, wie sich alle vom EMS gesteuerten Geräte verhalten, ob sie ein- oder ausgeschaltet werden. <BR><BR>
 Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist-Zustands (Nowcasting) unterstützt. Sämtliche Regeln können als Bedingung von der Vorhersage abhängig geschalten werden. Stimmt die Vorhersage nicht mehr, so wird dann die Regel übersprungen.
           </p>
@@ -231,40 +237,40 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
           <div class="row g-3">
             <div class="col-sm-6">
               <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Batterie Tiefentladeschutz in der Nacht</h3>
-                <p class="text-secondary mb-0">Verhindert ineffiziente Kleinst-Entladungen und schützt die Batterie gezielt in Schwachlastzeiten.</p>
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex1Title">Beispiel: Batterie Tiefentladeschutz in der Nacht</h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex1Text">Verhindert ineffiziente Kleinst-Entladungen und schützt die Batterie gezielt in Schwachlastzeiten.</p>
               </div>
             </div>
             <div class="col-sm-6">
               <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Batterie-Synchronisations Regelset</h3>
-                <p class="text-secondary mb-0">Automatische Kalibrierungsladung im Niedertarif nach 30 Tagen ohne 100% Aufladung.</p>
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex2Title">Beispiel: Batterie-Synchronisations Regelset</h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex2Text">Automatische Kalibrierungsladung im Niedertarif nach 30 Tagen ohne 100% Aufladung.</p>
               </div>
             </div>
             <div class="col-sm-6">
               <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Saisonal unterschiedliche Batterie-Ladestände (Sommer / Winter)</h3>
-                <p class="text-secondary mb-0">Automatische Anpassung von Tagesende- und Notstrom-Reserven je nach Jahreszeit.</p>
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex3Title">Beispiel: Saisonal unterschiedliche Batterie-Ladestände (Sommer / Winter)</h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex3Text">Automatische Anpassung von Tagesende- und Notstrom-Reserven je nach Jahreszeit.</p>
               </div>
             </div>
             <div class="col-sm-6">
               <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Stromhandel mit Batterieunterstützung </h3>
-                <p class="text-secondary mb-0">Aktive Lade-/Entladepläne für dynamische Tarife, aber nur während ertragsreichen Monaten</p>
-              </div>
-            </div>
-
-            <div class="col-sm-6">
-              <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Nulleinspeisung bei negativen Strompreisen </h3>
-                <p class="text-secondary mb-0">Die Einspeisung am Netzeinspeisepunkt wird auf Null Watt begrenzt, eigene Geräte können immer noch mit PV-Strom betrieben werden.</p>
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex4Title">Beispiel: Stromhandel mit Batterieunterstützung </h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex4Text">Aktive Lade-/Entladepläne für dynamische Tarife, aber nur während ertragsreichen Monaten</p>
               </div>
             </div>
 
             <div class="col-sm-6">
               <div class="card card-dark p-3 h-100">
-                <h3 class="h6 fw-bold text-info mb-1">Beispiel: Peakshave der Bezugsleistung </h3>
-                <p class="text-secondary mb-0">Die Batterie wird nur dann entladen, wenn am Netzbezugspunkt eine definierte Bezugsleistung überschritten wird.</p>
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex5Title">Beispiel: Nulleinspeisung bei negativen Strompreisen </h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex5Text">Die Einspeisung am Netzeinspeisepunkt wird auf Null Watt begrenzt, eigene Geräte können immer noch mit PV-Strom betrieben werden.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="card card-dark p-3 h-100">
+                <h3 class="h6 fw-bold text-info mb-1" data-i18n="better.ex6Title">Beispiel: Peakshave der Bezugsleistung </h3>
+                <p class="text-secondary mb-0" data-i18n="better.ex6Text">Die Batterie wird nur dann entladen, wenn am Netzbezugspunkt eine definierte Bezugsleistung überschritten wird.</p>
               </div>
             </div>
           </div>
@@ -281,32 +287,31 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     <!-- Box mit begrenzter Breite, hellem Hintergrund, abgerundeten Ecken und feinem Rahmen -->
     <div class="bg-light border rounded-4 p-4 p-md-5 mx-auto mb-5 shadow-sm" style="max-width: 820px;">
       <div class="text-center">
-        <h2 class="fw-bold mb-3">Einblicke in die Oberfläche</h2>
-        <p class="text-secondary">
+        <h2 class="fw-bold mb-3" data-i18n="surface.title">Einblicke in die Oberfläche</h2>
+        <p class="text-secondary" data-i18n="surface.subtitle">
           Wir legen Wert auf eine funktionale, aufgeräumte Benutzeroberfläche. Die Verwaltung der Einstellungen, Regeln und Regelgruppen ist in PEVO konsequent auf Komfort ausgelegt:
         </p>
       </div>
 
       <ul class="text-secondary mb-0 mx-auto" style="max-width: 680px;">
-        <li class="mb-2"><strong class="text-dark">Struktur:</strong> Durchgängig mehrstufig ausklappbare Menüsteuerung.</li>
-        <li class="mb-2"><strong class="text-dark">Flexibilität:</strong> Bestehende Regeln inklusive aller Optionen kopieren und per Drag-and-Drop sortieren.</li>
-        <li><strong class="text-dark">Direktzugriff:</strong> Regelgruppen erstellen und auf dem Startbildschirm bequem als Ein-/Ausschalter nutzen.</li>
-        <li><strong class="text-dark">Transparenz:</strong> Sämtliche Regel-Konfiguration liegt auf dem PEVO-Server im übersichtlichen YAML-Format vor – jederzeit direkt im Klartext lesbar und nachvollziehbar.</li>
+        <li class="mb-2" data-i18n-html="surface.li1"><strong class="text-dark">Struktur:</strong> Durchgängig mehrstufig ausklappbare Menüsteuerung.</li>
+        <li class="mb-2" data-i18n-html="surface.li2"><strong class="text-dark">Flexibilität:</strong> Bestehende Regeln inklusive aller Optionen kopieren und per Drag-and-Drop sortieren.</li>
+        <li data-i18n-html="surface.li3"><strong class="text-dark">Direktzugriff:</strong> Regelgruppen erstellen und auf dem Startbildschirm bequem als Ein-/Ausschalter nutzen.</li>
+        <li data-i18n-html="surface.li4"><strong class="text-dark">Transparenz:</strong> Sämtliche Regel-Konfiguration liegt auf dem PEVO-Server im übersichtlichen YAML-Format vor – jederzeit direkt im Klartext lesbar und nachvollziehbar.</li>
       </ul>
     </div>
 
     <div id="showcaseContainer" class="d-grid gap-5"></div>
   </div>
 </section>
-
 <!-- HARDWARE-SUPPORT & PLUGINS SEKTION -->
 <section id="hardware-support" class="py-5 section-soft">
   <div class="container py-4">
     <div class="row mb-5">
       <div class="col-lg-8">
-        <span class="text-primary fw-bold text-uppercase">Kompatibilität &amp; Schnittstellen</span>
-        <h2 class="display-6 fw-bold mt-1 mb-3">Hardware-Support &amp; Plugins</h2>
-        <p class="lead text-muted-pevo mb-0">
+        <span class="text-primary fw-bold text-uppercase" data-i18n="hw.badge">Kompatibilität &amp; Schnittstellen</span>
+        <h2 class="display-6 fw-bold mt-1 mb-3" data-i18n="hw.title">Hardware-Support &amp; Plugins</h2>
+        <p class="lead text-muted-pevo mb-0" data-i18n="hw.subtitle">
           PEVO unterstützt gängige Industriestandards und bietet dedizierte Plugins für Wechselrichter und Smart-Meter – modular erweiterbar durch die Community.
         </p>
       </div>
@@ -317,14 +322,14 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Schnittstellen</span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="hw.c1Badge">Schnittstellen</span>
           </div>
-          <h3 class="h5 fw-bold mb-3">Protokoll-Unterstützung</h3>
+          <h3 class="h5 fw-bold mb-3" data-i18n="hw.c1Title">Protokoll-Unterstützung</h3>
           <ul class="text-muted-pevo ps-3 mb-0 d-flex flex-column gap-2">
-            <li><strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong></li>
-            <li><strong>Modbus-RTU</strong> direkt bis zu vier seriellen USB-RS485 Adaptern auf verschiedenen Bus-Systemen</li>
-            <li>Integrierter <strong>Modbus-TCP-Proxy</strong></li>
-            <li>Erweiterbar auf bis zu <strong>127 Buslinien</strong> via USB-Hub</li>
+            <li data-i18n-html="hw.c1Li1"><strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong></li>
+            <li data-i18n-html="hw.c1Li2"><strong>Modbus-RTU</strong> direkt bis zu vier seriellen USB-RS485 Adaptern auf verschiedenen Bus-Systemen</li>
+            <li data-i18n-html="hw.c1Li3">Integrierter <strong>Modbus-TCP-Proxy</strong></li>
+            <li data-i18n-html="hw.c1Li4">Erweiterbar auf bis zu <strong>127 Buslinien</strong> via USB-Hub</li>
           </ul>
         </div>
       </div>
@@ -333,20 +338,20 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Wechselrichter</span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="hw.c2Badge">Wechselrichter</span>
           </div>
-          <h3 class="h5 fw-bold mb-3">Wechselrichter-Plugins</h3>
+          <h3 class="h5 fw-bold mb-3" data-i18n="hw.c2Title">Wechselrichter-Plugins</h3>
           
-          <p class="fw-semibold text-dark mb-2">Bereits unterstützt:</p>
+          <p class="fw-semibold text-dark mb-2" data-i18n="hw.c2Supported">Bereits unterstützt:</p>
           <ul class="text-muted-pevo ps-3 mb-3">
-            <li>Komplette <strong>Sofar Solar</strong> WR-Palette (String- &amp; Hybrid-Wechselrichter)</li>
+            <li data-i18n-html="hw.c2Li1">Komplette <strong>Sofar Solar</strong> WR-Palette (String- &amp; Hybrid-Wechselrichter)</li>
           </ul>
 
-          <p class="fw-semibold text-dark mb-2">In Planung:</p>
+          <p class="fw-semibold text-dark mb-2" data-i18n="hw.c2Planned">In Planung:</p>
           <ul class="text-muted-pevo ps-3 mb-0">
             <li>Huawei</li>
             <li>Fronius</li>
-            <li>SolarEdge &amp; weitere</li>
+            <li data-i18n="hw.c2LiMore">SolarEdge &amp; weitere</li>
           </ul>
         </div>
       </div>
@@ -355,18 +360,18 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Zähler/Messung &amp; Schalter</span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="hw.c3Badge">Zähler/Messung &amp; Schalter</span>
           </div>
-          <h3 class="h5 fw-bold mb-3">Messung-/Relais Plugins</h3>
-          <p class="text-muted-pevo mb-2">
+          <h3 class="h5 fw-bold mb-3" data-i18n="hw.c3Title">Messung-/Relais Plugins</h3>
+          <p class="text-muted-pevo mb-2" data-i18n="hw.c3Text">
             Unterstützte Zähler/Relais für Produktion, Import/Export und Verbrauch:
           </p>
           <ul class="text-muted-pevo ps-3 mb-0 d-flex flex-column gap-1">
-            <li><strong>Shelly 3EM + Relais</strong> (Gen 2)</li>
-            <li><strong>Shelly 3 Pro + Relais Zusatz</strong> (Gen 3)</li>
-            <li><strong>Shelly Relais Pro</strong> (Gen 3)</li>
-            <li><strong>Chint DTSU 666</strong></li>
-            <li><strong>Eastron SDM 630 RTU</strong> (MID-zugelassen)</li>
+            <li data-i18n-html="hw.c3Li1"><strong>Shelly 3EM + Relais</strong> (Gen 2)</li>
+            <li data-i18n-html="hw.c3Li2"><strong>Shelly 3 Pro + Relais Zusatz</strong> (Gen 3)</li>
+            <li data-i18n-html="hw.c3Li3"><strong>Shelly Relais Pro</strong> (Gen 3)</li>
+            <li data-i18n-html="hw.c3Li4"><strong>Chint DTSU 666</strong></li>
+            <li data-i18n-html="hw.c3Li5"><strong>Eastron SDM 630 RTU</strong> (MID-zugelassen)</li>
           </ul>
         </div>
       </div>
@@ -376,27 +381,26 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     <div class="card card-pevo p-4 mt-4 bg-white">
       <div class="row align-items-center g-3">
         <div class="col-lg-8">
-          <p class="text-muted-pevo mb-0">
+          <p class="text-muted-pevo mb-0" data-i18n-html="hw.evccNote">
             <strong>Wallboxen &amp; E-Autos:</strong> Über das integrierte <a href="#evcc" class="text-primary text-decoration-none fw-semibold">EVCC</a> werden zusätzlich hunderte Wallboxen und Fahrzeuge direkt unterstützt. Dein Gerät fehlt? Im Bereich <a href="#mitmachen" class="text-primary text-decoration-none fw-semibold">Mitmachen</a> erfährst du, wie du eigene Plugins beisteuern kannst.
           </p>
         </div>
         <div class="col-lg-4 text-lg-end">
-          <a href="#mitmachen" class="btn btn-outline-primary btn-sm">Eigenes Plugin entwickeln</a>
+          <a href="#mitmachen" class="btn btn-outline-primary btn-sm" data-i18n="hw.evccBtn">Eigenes Plugin entwickeln</a>
         </div>
       </div>
     </div>
   </div>
 </section>
-
 <!-- EVCC INTEGRATION SEKTION -->
 <section id="evcc" class="py-5">
   <div class="container py-4">
     <div class="row align-items-center g-5">
       <!-- Linke Spalte: Erklärung & Architektur -->
       <div class="col-lg-6">
-        <span class="text-primary fw-bold text-uppercase">Nahtlose Wallbox-Steuerung</span>
-        <h2 class="display-6 fw-bold mt-1 mb-3">EVCC und PEVO - ein Dreamteam</h2>
-        <p class="text-muted-pevo mb-4">
+        <span class="text-primary fw-bold text-uppercase" data-i18n="evcc.badge">Nahtlose Wallbox-Steuerung</span>
+        <h2 class="display-6 fw-bold mt-1 mb-3" data-i18n="evcc.title">EVCC und PEVO - ein Dreamteam</h2>
+        <p class="text-muted-pevo mb-4" data-i18n-html="evcc.text">
           EVCC ist bei PEVO zwar immer mit dabei, muss aber nicht zwingend verwendet werden. Das Besondere an der Architektur: <strong>PEVO agiert als virtueller Wechselrichter und Smart-Meter für <A href="https://evcc.io">EVCC</a>.</strong> Statt dass beide Systeme parallel und unkoordiniert auf deine Hardware zugreifen, bildet PEVO die zentrale Datendrehscheibe.<br><br>EVCC kann zum Ausprobieren mit einem temporären Lizenztoken betrieben werden, für den Dauergebrauch empfehlen wir den Kauf eines Supportokens direkt bei EVCC.
         </p>
 
@@ -408,8 +412,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               </svg>
             </div>
             <div>
-              <h3 class="h6 fw-bold mb-1">Keine Modbus-Kollisionen</h3>
-              <p class="text-muted-pevo mb-0">
+              <h3 class="h6 fw-bold mb-1" data-i18n="evcc.f1Title">Keine Modbus-Kollisionen</h3>
+              <p class="text-muted-pevo mb-0" data-i18n="evcc.f1Text">
                 PEVO liest Wechselrichter, Batterie und Zähler zentral aus und stellt die Werte sauber gebündelt für EVCC bereit.
               </p>
             </div>
@@ -422,8 +426,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               </svg>
             </div>
             <div>
-              <h3 class="h6 fw-bold mb-1">Intelligente Batterie-Priorisierung</h3>
-              <p class="text-muted-pevo mb-0">
+              <h3 class="h6 fw-bold mb-1" data-i18n="evcc.f2Title">Intelligente Batterie-Priorisierung</h3>
+              <p class="text-muted-pevo mb-0" data-i18n="evcc.f2Text">
                 Über den virtuellen Wechselrichter steuert PEVO gezielt, ob PV-Überschuss zuerst ins Auto oder in den Hausspeicher fliesst – abgestimmt auf deine Regeln und Strompreise.
               </p>
             </div>
@@ -436,8 +440,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               </svg>
             </div>
             <div>
-              <h3 class="h6 fw-bold mb-1">Sofort einsatzbereit &amp; volle Wallbox-Vielfalt</h3>
-              <p class="text-muted-pevo mb-0">
+              <h3 class="h6 fw-bold mb-1" data-i18n="evcc.f3Title">Sofort einsatzbereit &amp; volle Wallbox-Vielfalt</h3>
+              <p class="text-muted-pevo mb-0" data-i18n="evcc.f3Text">
                 Profitiere direkt ab Werk von hunderten unterstützten Wallboxen und Fahrzeug-Schnittstellen aus dem EVCC-Ökosystem – ganz ohne doppelte Konfiguration.
               </p>
             </div>
@@ -449,47 +453,46 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-6">
         <div class="card card-pevo shadow-sm p-4 p-lg-5 bg-white">
           <div class="text-center mb-4">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle mb-2">System-Architektur</span>
-            <h3 class="h5 fw-bold mb-0">So arbeiten PEVO &amp; EVCC zusammen</h3>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle mb-2" data-i18n="evcc.archBadge">System-Architektur</span>
+            <h3 class="h5 fw-bold mb-0" data-i18n="evcc.archTitle">So arbeiten PEVO &amp; EVCC zusammen</h3>
           </div>
 
           <!-- Ebene 1: Physische Hardware -->
           <div class="p-3 rounded-3 border bg-light text-center mb-2">
-            <div class="fw-bold text-uppercase text-muted-pevo mb-1">1. Physische Anlage</div>
-            <div class="fw-semibold text-dark ">PV-Wechselrichter · Batteriespeicher · Smart-Meter</div>
+            <div class="fw-bold text-uppercase text-muted-pevo mb-1" data-i18n="evcc.l1Title">1. Physische Anlage</div>
+            <div class="fw-semibold text-dark " data-i18n="evcc.l1Sub">PV-Wechselrichter · Batteriespeicher · Smart-Meter</div>
           </div>
 
           <div class="text-center text-primary fw-bold my-1">↓ <span class="fw-normal text-muted-pevo">Modbus / MQTT / HTTP</span></div>
 
           <!-- Ebene 2: PEVO Zentrale -->
           <div class="p-3 rounded-3 border border-primary bg-primary-subtle text-center mb-2">
-            <div class="fw-bold text-uppercase text-primary mb-1">2. PEVO EMS (Zentrale Steuerung)</div>
-            <div class="fw-bold text-dark">Agierender „Virtueller Wechselrichter“</div>
-            <div class="text-muted-pevo mt-1">48h-Prognose · Regelwerk · Batterie-Management</div>
+            <div class="fw-bold text-uppercase text-primary mb-1" data-i18n="evcc.l2Title">2. PEVO EMS (Zentrale Steuerung)</div>
+            <div class="fw-bold text-dark" data-i18n="evcc.l2Sub">Agierender „Virtueller Wechselrichter“</div>
+            <div class="text-muted-pevo mt-1" data-i18n="evcc.l2Desc">48h-Prognose · Regelwerk · Batterie-Management</div>
           </div>
 
-          <div class="text-center text-primary fw-bold my-1">↓ <span class="fw-normal text-muted-pevo">Virtuelle Produktionsangabe via MQTT</span></div>
+          <div class="text-center text-primary fw-bold my-1">↓ <span class="fw-normal text-muted-pevo" data-i18n="evcc.arrow2">Virtuelle Produktionsangabe via MQTT</span></div>
 
           <!-- Ebene 3: Integriertes EVCC -->
           <div class="p-3 rounded-3 border bg-light text-center">
-            <div class="fw-bold text-uppercase text-muted-pevo mb-1">3. Integriertes EVCC (immer dabei)</div>
-            <div class="fw-semibold text-dark ">Wallboxen · E-Autos · Phasenumschaltung · SOC-Abfrage</div>
+            <div class="fw-bold text-uppercase text-muted-pevo mb-1" data-i18n="evcc.l3Title">3. Integriertes EVCC (immer dabei)</div>
+            <div class="fw-semibold text-dark " data-i18n="evcc.l3Sub">Wallboxen · E-Autos · Phasenumschaltung · SOC-Abfrage</div>
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-
 <!-- SHOP SEKTION -->
 
 <section id="shop" class="py-5 section-soft">
   <div class="container py-4">
     <div class="row justify-content-center text-center mb-5">
       <div class="col-lg-8">
-        <span class="text-primary fw-bold text-uppercase">Empfehlung & Bezug</span>
-        <h2 class="display-6 fw-bold mt-1 mb-3">PEVO Shop</h2>
-        <p class="lead text-muted-pevo mb-2">
+        <span class="text-primary fw-bold text-uppercase" data-i18n="shop.badge">Empfehlung & Bezug</span>
+        <h2 class="display-6 fw-bold mt-1 mb-3" data-i18n="shop.title">PEVO Shop</h2>
+        <p class="lead text-muted-pevo mb-2" data-i18n="shop.subtitle">
           Du kannst PEVO auf eigener Hardware betreiben – oder dir unsere bewährten, getesteten Komponenten direkt sichern.
         </p>
       </div>
@@ -501,31 +504,31 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="d-flex justify-content-between align-items-start mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Komplett-Set</span>
-            <span class="fw-bold fs-5 text-dark">250 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="shop.p1Badge">Komplett-Set</span>
+            <span class="fw-bold fs-5 text-dark" data-i18n-html="shop.p1Price">250 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
           </div>
           
           <div class="text-center my-3">
             <img src="img/hardware-pevo.jpg" alt="PEVO Hardware Set mit Raspberry Pi 4b und StromPi" class="img-fluid" style="max-height: 160px; object-fit: contain;">
           </div>
 
-          <h3 class="h5 fw-bold mb-2">PEVO Hardware-Einheit, fertig im Gehäuse montiert</h3>
-          <p class="text-muted-pevo mb-3">
+          <h3 class="h5 fw-bold mb-2" data-i18n="shop.p1Title">PEVO Hardware-Einheit, fertig im Gehäuse montiert</h3>
+          <p class="text-muted-pevo mb-3" data-i18n="shop.p1Text">
             Leistungsfähige Hardware inklusive integrierter USV-Absicherung bei Stromausfall,
             (auch für EVCC und Homeassistant geeignet).
           </p>
           <ul class="text-muted-pevo ps-3 mb-4">
-            <li>Raspberry Pi 4B (3 GB RAM)</li>
-            <li>Joy-IT Strompi 3 Aufsteckmodul</li>
-            <li>Joy-IT Strompi-Spezial-Gehäuse mit Lüfter</li>
-            <li>StromPi USV &amp; LiFePo4-Batterie 1000mA</li>
-            <li>3A V5 Netzteil (Standalone oder Hutschiene)</li>
-            <li>MicroUSB- &amp; Netzwerk-Eckkabel</li>
-            <li>Achtung: Ohne SD-Karte</li>
+            <li data-i18n="shop.p1Li1">Raspberry Pi 4B (3 GB RAM)</li>
+            <li data-i18n="shop.p1Li2">Joy-IT Strompi 3 Aufsteckmodul</li>
+            <li data-i18n="shop.p1Li3">Joy-IT Strompi-Spezial-Gehäuse mit Lüfter</li>
+            <li data-i18n="shop.p1Li4">StromPi USV &amp; LiFePo4-Batterie 1000mA</li>
+            <li data-i18n="shop.p1Li5">3A V5 Netzteil (Standalone oder Hutschiene)</li>
+            <li data-i18n="shop.p1Li6">MicroUSB- &amp; Netzwerk-Eckkabel</li>
+            <li data-i18n="shop.p1Li7">Achtung: Ohne SD-Karte</li>
           </ul>
           <div class="mt-auto pt-3 border-top">
-            <span class="text-muted-pevo "> >25 Stk. auf Lager</span><br>
-            <span class="text-muted-pevo ">Bezug über die <a href="http://www.solaar.ch">SolAar Genossenschaft</a></span>
+            <span class="text-muted-pevo " data-i18n="shop.p1Stock"> >25 Stk. auf Lager</span><br>
+            <span class="text-muted-pevo " data-i18n-html="shop.sourceSolaar">Bezug über die <a href="http://solaar.ch">SolAar Genossenschaft</a></span>
           </div>
         </div>
       </div>
@@ -533,8 +536,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="d-flex justify-content-between align-items-start mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Schnittstelle</span>
-            <span class="fw-bold fs-5 text-dark">5 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="shop.p2Badge">Schnittstelle</span>
+            <span class="fw-bold fs-5 text-dark" data-i18n-html="shop.p2Price">5 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
           </div>
 
           <!-- Optional: Produktbild aus Folie 17 -->
@@ -542,19 +545,19 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
             <img src="img/hardware-rs485.jpg" alt="Modbus RTU USB-RS485 Adapter" class="img-fluid" style="max-height: 160px; object-fit: contain;">
           </div>
 
-          <h3 class="h5 fw-bold mb-2">USB-RS485 Adapter (Modbus RTU)</h3>
-          <p class="text-muted-pevo mb-3">
+          <h3 class="h5 fw-bold mb-2" data-i18n="shop.p2Title">USB-RS485 Adapter (Modbus RTU)</h3>
+          <p class="text-muted-pevo mb-3" data-i18n="shop.p2Text">
             Für die direkte serielle Anbindung von Wechselrichtern, Smart-Metern oder Wärmepumpen:
           </p>
           <ul class="text-muted-pevo ps-3 mb-4">
-            <li>Direktanschluss per USB</li>
-            <li>Bis zu 4 Adapter direkt ohne USB-Hub</li>
-            <li>Autostart der Adapter via Modbus-TCP-Proxy</li>
-            <li>Erweiterbar auf max. 127 Buslinien via USB-Hub</li>
+            <li data-i18n="shop.p2Li1">Direktanschluss per USB</li>
+            <li data-i18n="shop.p2Li2">Bis zu 4 Adapter direkt ohne USB-Hub</li>
+            <li data-i18n="shop.p2Li3">Autostart der Adapter via Modbus-TCP-Proxy</li>
+            <li data-i18n="shop.p2Li4">Erweiterbar auf max. 127 Buslinien via USB-Hub</li>
           </ul>
           <div class="mt-auto pt-3 border-top">
-            <span class="text-muted-pevo "> >20 Stk. auf Lager</span><br>
-            <span class="text-muted-pevo ">Bezug über die <a href="http://www.solaar.ch">SolAar Genossenschaft</a></span>
+            <span class="text-muted-pevo " data-i18n="shop.p2Stock"> >20 Stk. auf Lager</span><br>
+            <span class="text-muted-pevo " data-i18n-html="shop.sourceSolaar">Bezug über die <a href="http://solaar.ch">SolAar Genossenschaft</a></span>
           </div>
         </div>
       </div>
@@ -563,8 +566,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <div class="col-lg-4">
         <div class="card card-pevo shadow-sm h-100 p-4 d-flex flex-column">
           <div class="d-flex justify-content-between align-items-start mb-3">
-            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Kiosk-Display</span>
-            <span class="fw-bold fs-5 text-dark">100 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="shop.p3Badge">Kiosk-Display</span>
+            <span class="fw-bold fs-5 text-dark" data-i18n-html="shop.p3Price">100 CHF <small class="text-muted-pevo fw-normal fs-6">+ MwSt + Versand</small></span>
           </div>
 
           <!-- Optional: Produktbild Display -->
@@ -572,38 +575,35 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
             <img src="img/hardware-display.jpg" alt="Samsung Public Display QB24C 24 Zoll" class="img-fluid" style="max-height: 160px; object-fit: contain;">
           </div>
 
-          <h3 class="h5 fw-bold mb-2">Samsung Public Display QB24C (24")</h3>
-          <p class="text-muted-pevo mb-3">
+          <h3 class="h5 fw-bold mb-2" data-i18n="shop.p3Title">Samsung Public Display QB24C (24")</h3>
+          <p class="text-muted-pevo mb-3" data-i18n="shop.p3Text">
             Professionelles 24-Zoll-Display für die dauerhafte Visualisierung des PEVO Kiosk-Modus:
           </p>
           <ul class="text-muted-pevo ps-3 mb-4">
-            <li>Kompaktes 24-Zoll-Format für Technikräume, Eingangsbereiche, Empfangsräume oder für Schulen/öffentliche Gebäude</li>
-            <li>Inkl. Wandhalterung</li>
-            <li>Ideal für das PEVO Echtzeit-Dashboard</li>
-            <li>Ausgelegt für den zuverlässigen Dauerbetrieb (16/7)</li>
-            <li>WIFI- und Ethernet Support</li>
-            <li>Sechsstelliger PIN-Schutz gegen Manipulation</li>
+            <li data-i18n="shop.p3Li1">Kompaktes 24-Zoll-Format für Technikräume, Eingangsbereiche, Empfangsräume oder für Schulen/öffentliche Gebäude</li>
+            <li data-i18n="shop.p3Li2">Inkl. Wandhalterung</li>
+            <li data-i18n="shop.p3Li3">Ideal für das PEVO Echtzeit-Dashboard</li>
+            <li data-i18n="shop.p3Li4">Ausgelegt für den zuverlässigen Dauerbetrieb (16/7)</li>
+            <li data-i18n="shop.p3Li5">WIFI- und Ethernet Support</li>
+            <li data-i18n="shop.p3Li6">Sechsstelliger PIN-Schutz gegen Manipulation</li>
           </ul>
           <div class="mt-auto pt-3 border-top">
-            <span class="text-muted-pevo ">28 Stk. auf Lager. (Sonderpreis, nur solange Vorrat)</span><br>
-            <span class="text-muted-pevo ">Bezug über die <a href="http://www.solaar.ch">SolAar Genossenschaft</a></span>
+            <span class="text-muted-pevo " data-i18n="shop.p3Stock">28 Stk. auf Lager. (Sonderpreis, nur solange Vorrat)</span><br>
+            <span class="text-muted-pevo " data-i18n-html="shop.sourceSolaar">Bezug über die <a href="http://solaar.ch">SolAar Genossenschaft</a></span>
           </div>
         </div>
       </div>
     </div>
 </section>
-
-
-
   <!-- Aktuelles & Updates (OpenEMS-Stil, per script.js befüllt) -->
   <section id="aktuelles" class="py-5">
     <div class="container py-lg-3">
       <div class="d-flex justify-content-between align-items-end mb-4">
         <div>
-          <h2 class="fw-bold mb-1">Aktuelles &amp; Releases</h2>
-          <p class="text-secondary mb-0">Neuigkeiten aus der Entwicklung, Integrationen und Termine.</p>
+          <h2 class="fw-bold mb-1" data-i18n="news.title">Aktuelles &amp; Releases</h2>
+          <p class="text-secondary mb-0" data-i18n="news.subtitle">Neuigkeiten aus der Entwicklung, Integrationen und Termine.</p>
         </div>
-        <a href="https://github.com/blappm/pevo" target="_blank" class="btn btn-outline-primary btn-sm">Alle Updates auf GitHub →</a>
+        <a href="https://github.com/blappm/pevo" target="_blank" class="btn btn-outline-primary btn-sm" data-i18n="news.githubBtn">Alle Updates auf GitHub →</a>
       </div>
       <div class="row g-4" id="newsGrid"></div>
     </div>
@@ -614,9 +614,9 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
   <div class="container py-4">
     <div class="row mb-5">
       <div class="col-lg-8">
-        <span class="text-primary fw-bold text-uppercase">Open-Source &amp; Community</span>
-        <h2 class="display-6 fw-bold mt-1 mb-3">Mitmachen bei PEVO</h2>
-        <p class="lead text-muted-pevo mb-0">
+        <span class="text-primary fw-bold text-uppercase" data-i18n="contrib.badge">Open-Source &amp; Community</span>
+        <h2 class="display-6 fw-bold mt-1 mb-3" data-i18n="contrib.title">Mitmachen bei PEVO</h2>
+        <p class="lead text-muted-pevo mb-0" data-i18n="contrib.subtitle">
           PEVO lebt vom Austausch zwischen Entwicklern, Installateuren und Selbstbauern. Egal ob mit Code, Fehlerberichten oder Erfahrung aus der Praxis – jeder Beitrag bringt das Projekt weiter.
         </p>
       </div>
@@ -632,8 +632,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
             </svg>
           </div>
-          <h3 class="h5 fw-bold mb-2">Plugins &amp; Entwicklung</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2" data-i18n="contrib.c1Title">Plugins &amp; Entwicklung</h3>
+          <p class="text-muted-pevo mb-0" data-i18n-html="contrib.c1Text">
             Du möchtest neue <strong>Plugins für Wechselrichter, Batteriespeicher oder Smart-Meter</strong> entwickeln? Reiche deine Erweiterungen per Pull-Request ein oder werde direkt Contributor im Projekt.
           </p>
         </div>
@@ -647,8 +647,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
             </svg>
           </div>
-          <h3 class="h5 fw-bold mb-2">Fehler melden &amp; verbessern</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2" data-i18n="contrib.c2Title">Fehler melden &amp; verbessern</h3>
+          <p class="text-muted-pevo mb-0" data-i18n-html="contrib.c2Text">
             Du hast einen Bug entdeckt, einen Edge-Case gefunden oder eine Idee zur Optimierung? Melde deine Beobachtungen oder schicke uns direkt einen Fix per <strong>Pull-Request</strong>.
           </p>
         </div>
@@ -662,8 +662,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
               <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
             </svg>
           </div>
-          <h3 class="h5 fw-bold mb-2">Support-Forum &amp; Erfahrung</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h5 fw-bold mb-2" data-i18n="contrib.c3Title">Support-Forum &amp; Erfahrung</h3>
+          <p class="text-muted-pevo mb-0" data-i18n-html="contrib.c3Text">
             Für das <strong>geplante Support-Forum</strong> suchen wir engagierte Anwender, die ihr Wissen teilen und andere Nutzer bei Einrichtung, Regeln und Fragen unterstützen.
           </p>
         </div>
@@ -674,8 +674,8 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     <div class="card card-pevo shadow-sm p-4 p-lg-5 bg-white">
       <div class="row align-items-center g-4">
         <div class="col-lg-8">
-          <h3 class="h4 fw-bold mb-2">Du möchtest Contributor werden oder im Support mithelfen?</h3>
-          <p class="text-muted-pevo mb-0">
+          <h3 class="h4 fw-bold mb-2" data-i18n="contrib.contactTitle">Du möchtest Contributor werden oder im Support mithelfen?</h3>
+          <p class="text-muted-pevo mb-0" data-i18n="contrib.contactText">
             Schreib mir gerne direkt eine kurze Nachricht – ich freue mich über jeden Austausch und Unterstützung rund um PEVO.
           </p>
         </div>
@@ -688,7 +688,6 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     </div>
   </div>
 </section>
-
 <section id="rechtliches" class="py-5 border-top">
   <div class="container">
     <div class="row g-4">
@@ -696,31 +695,31 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <!-- IMPRESSUM -->
       <div class="col-lg-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h2 class="h4 fw-bold mb-3">Impressum</h2>
-          <p class="small text-muted-pevo mb-2">
+          <h2 class="h4 fw-bold mb-3" data-i18n="legal.impTitle">Impressum</h2>
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.impResp">
             <strong>Verantwortlich für den Inhalt dieser Webseite:</strong><br>
             Martin Blapp<br>
             Allmendstrasse 64<br>
             4612 Wangen b. Olten, Schweiz
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.impContact">
             <strong>Kontakt:</strong><br>
             E-Mail: <a href="mailto:martin.blapp@nashire.com">martin.blapp@nashire.com</a>
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.impSales">
             <strong>Hardware-Vertrieb / Shop-Abwicklung:</strong><br>
             SolAar Genossenschaft<br>
             Allmendstrasse 64<br>
             4612 Wangen b. Olten, Schweiz
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.impSalesMail">
             E-Mail: <a href="mailto:kontakt@solaar.ch">kontakt@solaar.ch</a>
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.impLicense">
             <strong>Open-Source-Lizenz:</strong><br>
             Der Quellcode von PEVO ist lizenziert unter der <strong>BSD-3-Clause-Lizenz</strong> (3-Klausel-BSD-Lizenz). Die Nutzung, Veränderung und Weiterverbreitung ist im Rahmen der Lizenzbedingungen frei gestattet. PEVO enthält zudem weitere OpenSource-Software mit anderen, unterschiedlichen Lizenzen, welche unverändert gelten.
           </p>
-          <p class="small text-muted-pevo mb-0">
+          <p class="small text-muted-pevo mb-0" data-i18n-html="legal.impDisclaimer">
             <strong>Haftungsausschluss:</strong><br>
             Die Inhalte dieser Webseite wurden mit grösster Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte sowie für externe Links wird keine Gewähr übernommen. PEVO ist ein Open-Source-Projekt; die Nutzung der Software erfolgt auf eigene Verantwortung.
           </p>
@@ -730,20 +729,20 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
       <!-- DATENSCHUTZERKLÄRUNG -->
       <div class="col-lg-6">
         <div class="card card-pevo shadow-sm h-100 p-4">
-          <h2 class="h4 fw-bold mb-3">Datenschutzerklärung</h2>
-          <p class="small text-muted-pevo mb-2">
+          <h2 class="h4 fw-bold mb-3" data-i18n="legal.privTitle">Datenschutzerklärung</h2>
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.priv1">
             <strong>1. Grundsatz (100 % Lokal):</strong><br>
-            Der Schutz Ihrer Privatsphäre ist uns wichtig. Die PEVO-Software selbst arbeitet vollständig lokal auf Ihrer eigenen Hardware und überträgt keinerlei Energiedaten in eine Cloud. Ein Internet-Anschluss wird von PEVO nur dazu benötigt, Wetter-Daten herunterzuladen, damit Vorhersagen zu der PV-Produktion gemacht werden können oder um dynamische Day-Ahead-Tarife abzufragen (Quelle EPXCH-Tarif: <a HREF="https://api.energy-charts.info/">energy-charts.info</a>, derzeitiger verwendeter Wetterdienst-Anbieter: <a HREF="https://open-meteo.com">open-meteo.com</a>)
+            Der Schutz Ihrer Privatsphäre ist uns wichtig. Die PEVO-Software selbst arbeitet vollständig lokal auf Ihrer eigenen Hardware und überträgt keinerlei Energiedaten in eine Cloud. Ein Internet-Anschluss wird von PEVO nur dazu benötigt, Wetter-Daten herunterzuladen, damit Vorhersagen zu der PV-Produktion gemacht werden können oder um dynamische Day-Ahead-Tarife abzufragen (Quelle EPXCH-Tarif: <a HREF="https://energy-charts.info">energy-charts.info</a>, derzeitiger verwendeter Wetterdienst-Anbieter: <a HREF="https://open-meteo.com">open-meteo.com</a>)
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.priv2">
             <strong>2. Besuch dieser Webseite:</strong><br>
             Beim Aufrufen dieser Webseite (pevo.io) werden durch den Hosting-Provider automatisch technische Server-Logfiles (IP-Adresse, Datum, Uhrzeit, Browser-Typ) erfasst, um den sicheren Betrieb zu gewährleisten. Diese Webseite verwendet keine Tracking-Cookies und keine Analyse-Tools von Drittanbietern.
           </p>
-          <p class="small text-muted-pevo mb-2">
+          <p class="small text-muted-pevo mb-2" data-i18n-html="legal.priv3">
             <strong>3. Kontaktaufnahme & Shop-Anfragen:</strong><br>
             Bei einer Kontaktaufnahme per E-Mail werden Ihre Angaben zwecks Bearbeitung der Anfrage gespeichert und nicht ohne Ihre Einwilligung an unbeteiligte Dritte weitergegeben. Erfolgt eine Hardware-Bestellung über die SolAar Genossenschaft, werden die für Lieferung und Rechnungsstellung erforderlichen Daten zweckgebunden an diese sowie an beteiligte Versanddienstleister übermittelt.
           </p>
-          <p class="small text-muted-pevo mb-0">
+          <p class="small text-muted-pevo mb-0" data-i18n-html="legal.priv4">
             <strong>4. Ihre Rechte (nach Schweizer DSG):</strong><br>
             Sie haben im Rahmen des geltenden Datenschutzrechts jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer bei uns gespeicherten personenbezogenen Daten.
           </p>
@@ -753,14 +752,13 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     </div>
   </div>
 </section>
-
   <!-- Footer -->
   <footer class="py-4 border-top border-secondary text-center text-secondary ">
   <div class="container">
-    PEVO – Open-Source EMS & Batterie-Steuerung · 
+    <span data-i18n="footer.copy">PEVO – Open-Source EMS & Batterie-Steuerung</span> · 
     <a href="https://github.com/blappm/pevo" class="text-primary">GitHub</a> ·
-    <a href="#rechtliches">Impressum</a> · 
-    <a href="#rechtliches">Datenschutzerklärung</a>
+    <a href="#rechtliches" data-i18n="footer.imprint">Impressum</a> · 
+    <a href="#rechtliches" data-i18n="footer.privacy">Datenschutzerklärung</a>
   </div>
   </footer>
 
@@ -780,7 +778,7 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
           <p id="lbVisible" class="mb-1 text-light mt-1"></p>
           <p id="lbAction" class="mb-0 text-secondary"></p>
         </div>
-        <span class="text-secondary text-nowrap">ESC zum Schliessen · Pfeiltasten zum Blättern</span>
+        <span class="text-secondary text-nowrap" data-i18n="ui.lbHint">ESC zum Schliessen · Pfeiltasten zum Blättern</span>
       </div>
     </div>
   </div>

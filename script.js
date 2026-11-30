@@ -1,100 +1,77 @@
-const screenshots = [
-  {
-    file: "img/screenshot-1.png",
-    tag: "ECHTZEIT-MONITORING",
-    title: "Dashboard und Schaltfläche",
-    visible: "Animierter Energiefluss zwischen PV-Strings, Batterie, Hausverbrauch und Netz. Anzeige und Schaltfläche der Regelgruppen/Features.",
-    action: "Überwacht alle Leistungsflüsse alle 2-3 Sekunden und stellt die wichtigsten Kennzahlen dar. Regelgruppen lassen sich auf dem unteren Teil des Dashboards ganz simpel ein- und ausschalten."
-  },
-  {
-    file: "img/screenshot-8.png",
-    tag: "48H-AUTOPILOT (Berechnung)",
-    title: "Lineare Optimierung für die optimale Batterienutzung",
-    visible: "Rohdaten für die Steuerung: Optimierte 48h-Lade-/Entladepläne für eine bestmögliche Batterienutzung mit PV-Ertragsprognose, Hausverbrauch, EPEX-Stundenpreisen.",
-    action: "Berechnet alle fünf Minuten neu (Stunden- oder viertelstundenweise), wann Solarstrom gespeichert, direkt verbraucht oder zu bestmöglichen Preisen aus der Batterie ins Netz eingespeist wird. Linopt unterstützt auch Abriegelung von PV-Strom bei Negativpreisen, kann zudem sogar Peak-Shaving/Bottom-Shaving des Lastprofils mit dem Markthandel verbinden.",
-    githubUrl: "https://github.com/blappm/pevo/blob/main/src/linopt-battery/linopt-battery.py"
-  },
-  {
-    file: "img/screenshot-2.png",
-    tag: "48H-AUTOPILOT (Visualisierung)",
-    title: "Darstellung eines oder mehrerer 48h-Lade-/Entladepläne",
-    visible: "Visualisierung: Optimierte 48h-Lade-/Entladepläne für eine bestmögliche Batterienutzung mit PV-Ertragsprognose, Hausverbrauch, EPEX-Stundenpreisen.",
-    action: "Stellt einen oder mehrere Lade-/Entladepläne für die nächsten 48 Stunden grafisch dar, ideal auch für Simulationen zwischen verschiedenen Batterie-Grössen oder Vergleiche zwischen den Ladeplänen mit anderen minimalen Rest-SOCs."
-  },
-  {
-    file: "img/screenshot-3.png",
-    tag: "REGELWERK",
-    title: "Priorisierte EMS-Steuerung",
-    visible: "Priorisierte Regelverwaltung mit 20 Bedingungen und 13 Aktionen.",
-    action: "Wertet Regeln der Reihenfolge nach aus bis eine passt – per Drag-and-Drop sortierbar und als Gruppen schaltbar."
-  },
-  {
-    file: "img/screenshot-4.png",
-    tag: "NETZANALYSE",
-    title: "Netz-Monitoring On-Grid & Off-Grid",
-    visible: "Spannungsverlauf L1–L3 in Volt sowie Tabelle mit aktuellen, maximalen und minimalen Werten für Strom und Frequenz.",
-    action: "Zeigt Netzschwankungen im Netz- und Ersatzstrombetrieb, ideal bei der Fehlersuche nach Abschaltungen."
-  },
-  {
-    file: "img/screenshot-5.png",
-    tag: "TARIFE",
-    title: "Tarif-Engine",
-    visible: "Zeitfenster für die jeweiligen Tarife, Feiertagsregeln, Marktprämien",
-    action: "Tarifverwaltung für manuelle oder dynamische Tarife bei Strom-Import, Export und Netz. Es können Tarife und Tarifzeiten mutiert oder neu erfasst werden."
-  },
-  {
-    file: "img/screenshot-6.png",
-    tag: "ZEV",
-    title: "ZEV-Abrechnung",
-    visible: "Abrechnungstool für ZEV-Teilnehmer.",
-    action: "Erstellt ZEV-Abrechnungen auf Basis von erfassten MID-Zählerdaten."
-  },
-  {
-    file: "img/screenshot-9.png",
-    tag: "KONFIGURATION",
-    title: "Elegante Geräte-Auswahl",
-    visible: "Verfügbare Geräte im lokalen Ethernet. Die rot markierten Einträge sind vom Modbus-RTU Proxy, es sind also zwei RS485 Sticks in diesem PEVO-Setup eingesteckt",
-    action: "Scannt das lokale Netz und stellt die gefundene Geräte sichtbar dar."
-  },
-  {
-    file: "img/screenshot-7.png",
-    tag: "MONITORING",
-    title: "Externer Energie-Monitor",
-    visible: "Externer Full-Screen Energie-Monitor",
-    action: "Zeigt das Echtzeit-Dashboard mit Ertrags- und Bezugsprognose und effektivem Ertrag/Bezug auf einen zusätzlichen HTTP-Port für den Kiosk-Modus auf Präsentation-Displays"
-  }
-];
-
-const newsItems = [
-  {
-    date: "September 2026",
-    category: "Autopilot",
-    title: "Automatische Steuerung (Autopilot) bereit für die dynamischen EPEX-Tarife",
-    text: "Nach einer intensiven Testphase mit Tests von diversen Edge-Cases ist die vollautomatische Batteriesteuerung nun einsatzbereit. Ein Laden der Batterie mit Netzstrom ist nicht vorgesehen, Entladen von Batteriestrom ins Netz ist möglich."
-  },
-  {
-    date: "Oktober 2026",
-    category: "Integration",
-    title: "ZEV-Abrechnung",
-    text: "Lastgangdaten von MID-Zählern werden direkt verarbeitet – inklusive PDF-Rechnungserstellung per Klick. PV-Strom und Strom aus der Batterie können unterschiedlich bepreist werden.<br><br> Beispiel für eine generierte <a href='pdf/ZEV_Rechnung_Einlegerwohnung_0bb432f8-7fe9-11f0-905d-8bbc69c02d0d_Q4_2026_prov.pdf'>ZEV-Rechnung</a>"
-  },
-  {
-    date: "28.11.2026",
-    category: "Selbstbauertagung",
-    title: "PEVO wird an der Selbstbauertagung in Olten offiziell vorgestellt.",
-    text: "<a href='https://www.vese.ch/pv-praxis-tagung-2026/'>Link zur Tagung</a>"
-  }
-];
-
+let currentLang = "de";
+let translations = {};
 let currentIdx = 0;
 
-function initPage() {
+// Helferfunktion für verschachtelte JSON-Keys (z.B. "hero.title")
+function getNestedTranslation(obj, path) {
+  return path.split('.').reduce((acc, part) => acc && acc[part], obj);
+}
+
+// Sprache laden und Seite aktualisieren
+async function loadLanguage(lang) {
+  try {
+    const response = await fetch(`lang/${lang}.json`);
+    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+    translations = await response.json();
+    currentLang = lang;
+    document.documentElement.lang = lang;
+
+    applyStaticTranslations();
+    renderDynamicContent();
+    updateSwitcherUI();
+  } catch (error) {
+    console.error("Fehler beim Laden der Sprachdatei:", error);
+  }
+}
+
+// Alle statischen HTML-Elemente mit data-i18n übersetzen
+function applyStaticTranslations() {
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    const text = getNestedTranslation(translations, key);
+    if (text) el.textContent = text;
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach(el => {
+    const key = el.getAttribute("data-i18n-html");
+    const html = getNestedTranslation(translations, key);
+    if (html) el.innerHTML = html;
+  });
+
+  if (translations.meta?.title) {
+    document.title = translations.meta.title;
+  }
+}
+
+// Button-Text oben rechts (z.B. "FR") und aktiven Menüpunkt aktualisieren
+function updateSwitcherUI() {
+  const btn = document.getElementById("currentLangBtn");
+  if (btn) {
+    btn.textContent = `${currentLang.toUpperCase()} `;
+  }
+
+  document.querySelectorAll(".lang-link").forEach(link => {
+    if (link.getAttribute("data-lang") === currentLang) {
+      link.classList.add("active");
+    } else {
+      link.classList.remove("active");
+    }
+  });
+}
+
+// Screenshots und News aus dem geladenen JSON rendern
+function renderDynamicContent() {
+  const ui = translations.ui || {};
+  const screenshots = translations.screenshots || [];
+  const newsItems = translations.newsItems || [];
+
   const container = document.getElementById("showcaseContainer") || document.getElementById("galleryGrid");
   if (container) {
     container.innerHTML = screenshots.map((s, idx) => {
       const reverseClass = idx % 2 === 1 ? "flex-lg-row-reverse" : "";
-      const githubBtn = s.githubUrl
-        ? `<a href="${s.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Sourcecode auf GitHub öffnen</a>`
+      githubUrl = "https://github.com/blappm/pevo/blob/main/src/linopt-battery/linopt-battery.py"
+      const githubBtn = "https://github.com"
+        ? `<a href="${githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">${ui.githubBtn || "Sourcecode auf GitHub öffnen"}</a>`
         : "";
 
       return `
@@ -103,17 +80,17 @@ function initPage() {
             <div class="card card-pevo shadow-sm overflow-hidden shot-card" onclick="openLightbox(${idx})">
               <div class="shot-img-wrap">
                 <img src="${s.file}" alt="${s.title}" loading="lazy">
-                <span class="badge bg-dark bg-opacity-75 text-white position-absolute bottom-0 end-0 m-3">⛶ Vollbild</span>
+                <span class="badge bg-dark bg-opacity-75 text-white position-absolute bottom-0 end-0 m-3">⛶ ${ui.fullscreenBadge || "Vollbild"}</span>
               </div>
             </div>
           </div>
           <div class="col-lg-5">
             <span class="text-primary fw-bold small">${s.tag}</span>
             <h3 class="h3 fw-bold mt-1 mb-3">${s.title}</h3>
-            <p class="mb-2"><strong class="text-primary">Sichtbar:</strong> ${s.visible}</p>
-            <p class="text-muted-pevo mb-4"><strong>Funktion:</strong> ${s.action}</p>
+            <p class="mb-2"><strong class="text-primary">${ui.visibleLabel || "Sichtbar:"}</strong> ${s.visible}</p>
+            <p class="text-muted-pevo mb-4"><strong>${ui.actionLabel || "Funktion:"}</strong> ${s.action}</p>
             <div class="d-flex flex-wrap gap-2">
-              <button class="btn btn-outline-primary btn-sm" onclick="openLightbox(${idx})">Screenshot im Vollbild öffnen</button>
+              <button class="btn btn-outline-primary btn-sm" onclick="openLightbox(${idx})">${ui.fullscreenBtn || "Screenshot im Vollbild öffnen"}</button>
               ${githubBtn}
             </div>
           </div>
@@ -140,13 +117,17 @@ function initPage() {
 }
 
 function renderSlide() {
+  const screenshots = translations.screenshots || [];
+  const ui = translations.ui || {};
   const s = screenshots[currentIdx];
+  if (!s) return;
+
   document.getElementById("lbImg").src = s.file;
   document.getElementById("lbImg").alt = s.title;
   document.getElementById("lbCounter").textContent = `${currentIdx + 1} / ${screenshots.length}`;
   document.getElementById("lbTitle").textContent = s.title;
-  document.getElementById("lbVisible").innerHTML = `<strong class="text-info">Sichtbar:</strong> ${s.visible}`;
-  document.getElementById("lbAction").innerHTML = `<strong class="text-warning">Funktion:</strong> ${s.action}`;
+  document.getElementById("lbVisible").innerHTML = `<strong class="text-info">${ui.visibleLabel || "Sichtbar:"}</strong> ${s.visible}`;
+  document.getElementById("lbAction").innerHTML = `<strong class="text-warning">${ui.actionLabel || "Funktion:"}</strong> ${s.action}`;
 }
 
 function openLightbox(idx) {
@@ -166,15 +147,32 @@ function closeLightbox() {
 }
 
 function changeSlide(step) {
+  const screenshots = translations.screenshots || [];
   currentIdx = (currentIdx + step + screenshots.length) % screenshots.length;
   renderSlide();
 }
 
 document.addEventListener("keydown", (e) => {
-  if (!document.getElementById("lightbox").classList.contains("active")) return;
+  const lb = document.getElementById("lightbox");
+  if (!lb || !lb.classList.contains("active")) return;
   if (e.key === "Escape") closeLightbox();
   if (e.key === "ArrowRight") changeSlide(1);
   if (e.key === "ArrowLeft") changeSlide(-1);
 });
 
-document.addEventListener("DOMContentLoaded", initPage);
+document.addEventListener("DOMContentLoaded", () => {
+  // Klick-Events für Dropdown-Sprachauswahl binden
+  document.querySelectorAll(".lang-link").forEach(link => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const selectedLang = link.getAttribute("data-lang");
+      if (selectedLang) {
+        loadLanguage(selectedLang);
+      }
+    });
+  });
+
+  // Beim Laden immer mit Default "de" starten
+  loadLanguage("de");
+});
+
