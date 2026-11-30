@@ -65,12 +65,17 @@ function renderDynamicContent() {
   const screenshots = translations.screenshots || [];
   const newsItems = translations.newsItems || [];
 
+  // Technische Sourcecode-Links direkt nach Screenshot-Datei zuordnen
+  const repoLinks = {
+    "img/screenshot-8.png": "https://github.com/blappm/pevo/blob/main/src/linopt-battery/linopt-battery.py"
+  };
+
   const container = document.getElementById("showcaseContainer") || document.getElementById("galleryGrid");
   if (container) {
     container.innerHTML = screenshots.map((s, idx) => {
       const reverseClass = idx % 2 === 1 ? "flex-lg-row-reverse" : "";
-      githubUrl = "https://github.com/blappm/pevo/blob/main/src/linopt-battery/linopt-battery.py"
-      const githubBtn = "https://github.com"
+      const githubUrl = s.githubUrl || repoLinks[s.file];
+      const githubBtn = githubUrl
         ? `<a href="${githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">${ui.githubBtn || "Sourcecode auf GitHub öffnen"}</a>`
         : "";
 
