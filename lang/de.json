@@ -5,7 +5,7 @@
   "nav": {
     "whatIsEms": "Was ist ein EMS?",
     "whyPevo": "Warum PEVO?",
-    "whereBetter": "Wo ist PEVO besser?",
+    "whereBetter": "Wo PEVO besser ist",
     "ui": "Oberfläche",
     "hardware": "Hardware",
     "evcc": "EVCC",
@@ -157,7 +157,7 @@
     "p3Title": "Samsung Public Display QB24C (24\")",
     "p3Text": "Professionelles 24-Zoll-Display für die dauerhafte Visualisierung des PEVO Kiosk-Modus:",
     "p3Li1": "Kompaktes 24-Zoll-Format für Technikräume, Eingangsbereiche, Empfangsräume oder für Schulen/öffentliche Gebäude",
-    "p3Li2": "Inkl. Wandhalterung",
+    "p3Li2": "Wandhalterung zusätzlich 5 CHF",
     "p3Li3": "Ideal für das PEVO Echtzeit-Dashboard",
     "p3Li4": "Ausgelegt für den zuverlässigen Dauerbetrieb (16/7)",
     "p3Li5": "WIFI- und Ethernet Support",
