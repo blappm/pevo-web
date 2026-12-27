@@ -2,6 +2,36 @@ let currentLang = "de";
 let translations = {};
 let currentIdx = 0;
 
+const SCREENSHOT7_SLIDES = [
+  "img/screenshot-7a.png",
+  "img/screenshot-7b.png",
+  "img/screenshot-7c.png",
+  "img/screenshot-7d.png",
+  "img/screenshot-7e.png",
+  "img/screenshot-7f.png"
+];
+let screenshot7SlideIdx = 0;
+let screenshot7Timer = null;
+
+function startScreenshot7Slideshow() {
+  if (screenshot7Timer) clearInterval(screenshot7Timer);
+  screenshot7Timer = setInterval(() => {
+    screenshot7SlideIdx = (screenshot7SlideIdx + 1) % SCREENSHOT7_SLIDES.length;
+    const nextSrc = SCREENSHOT7_SLIDES[screenshot7SlideIdx];
+
+    const cardImg = document.querySelector('img[data-slideshow="screenshot-7"]');
+    if (cardImg) cardImg.src = nextSrc;
+
+    const lb = document.getElementById("lightbox");
+    const screenshots = translations.screenshots || [];
+    if (lb && lb.classList.contains("active") && screenshots[currentIdx]?.file === "img/screenshot-7.png") {
+      const lbImg = document.getElementById("lbImg");
+      if (lbImg) lbImg.src = nextSrc;
+    }
+  }, 10000);
+}
+
+
 // Helferfunktion für verschachtelte JSON-Keys (z.B. "hero.title")
 function getNestedTranslation(obj, path) {
   return path.split('.').reduce((acc, part) => acc && acc[part], obj);
@@ -84,7 +114,7 @@ function renderDynamicContent() {
           <div class="col-lg-7">
             <div class="card card-pevo shadow-sm overflow-hidden shot-card" onclick="openLightbox(${idx})">
               <div class="shot-img-wrap">
-                <img src="${s.file}" alt="${s.title}" loading="lazy">
+                <img src="${s.file === 'img/screenshot-7.png' ? SCREENSHOT7_SLIDES[screenshot7SlideIdx] : s.file}" ${s.file === 'img/screenshot-7.png' ? 'data-slideshow="screenshot-7"' : ''} alt="${s.title}" loading="lazy">
                 <span class="badge bg-dark bg-opacity-75 text-white position-absolute bottom-0 end-0 m-3">⛶ ${ui.fullscreenBadge || "Vollbild"}</span>
               </div>
             </div>
@@ -127,7 +157,7 @@ function renderSlide() {
   const s = screenshots[currentIdx];
   if (!s) return;
 
-  document.getElementById("lbImg").src = s.file;
+  document.getElementById("lbImg").src = (s.file === "img/screenshot-7.png") ? SCREENSHOT7_SLIDES[screenshot7SlideIdx] : s.file;
   document.getElementById("lbImg").alt = s.title;
   document.getElementById("lbCounter").textContent = `${currentIdx + 1} / ${screenshots.length}`;
   document.getElementById("lbTitle").textContent = s.title;
@@ -179,5 +209,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Beim Laden immer mit Default "de" starten
   loadLanguage("de");
+  startScreenshot7Slideshow();
 });
 
