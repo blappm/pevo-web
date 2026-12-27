@@ -302,6 +302,33 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
     </div>
 
     <div id="showcaseContainer" class="d-grid gap-5"></div>
+
+    <!-- Public Display & Multi-Screen Kiosk Highlight -->
+    <div class="bg-light border rounded-4 p-4 p-md-5 mx-auto mt-5 shadow-sm" style="max-width: 920px;">
+      <div class="text-center mb-4">
+        <span class="badge bg-primary-subtle text-primary border border-primary-subtle mb-2" data-i18n="surface.kioskBadge">Multi-Screen Kiosk &amp; Webadmin</span>
+        <h3 class="h4 fw-bold mb-2" data-i18n="surface.kioskTitle">Ausgebautes Public Display System (10 Ansichts-Typen)</h3>
+        <p class="text-secondary mb-0" data-i18n="surface.kioskSubtitle">
+          Verwalten Sie beliebig viele Informationsbildschirme (Empfangshalle, Kantine, Technikraum, Schule) zentral im PEVO Webadmin – mit eigenem URL-Kürzel, Zeitplänen, automatischem Tag-/Nacht-Modus und Live-Platzhaltern.
+        </p>
+      </div>
+      <div class="row g-3 text-secondary">
+        <div class="col-md-6">
+          <ul class="mb-0 d-flex flex-column gap-2">
+            <li data-i18n-html="surface.kioskLi1"><strong class="text-dark">Live-Energiefluss &amp; PV-Dashboard:</strong> Animierter Tag-/Nacht-Energiefluss, 5-Minuten-Verlaufskurven, Prognosen und Monats-/Jahresbalken.</li>
+            <li data-i18n-html="surface.kioskLi2"><strong class="text-dark">Kreisdiagramme &amp; Öko-Bilanz:</strong> MPPT-Anteile, Verbrauchermix, Eigenverbrauch, Autarkiegrad sowie 10 Öko-Vektorgrafiken (CO₂, Bäume, E-Auto).</li>
+            <li data-i18n-html="surface.kioskLi3"><strong class="text-dark">Wetter- &amp; Solarprognose-Widget:</strong> Lokales 3-Tages-Wetter mit Ertragsschätzung und animiertem Wetter-Layer (Sonne, Regen, Schnee, Nebel).</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul class="mb-0 d-flex flex-column gap-2">
+            <li data-i18n-html="surface.kioskLi4"><strong class="text-dark">PDF-Viewer, Fotos &amp; Tabellen:</strong> Mehrseitige PDFs, Vollbild-Fotos mit Live-Daten-Overlay sowie freie Infotexte und Excel-Tabellen.</li>
+            <li data-i18n-html="surface.kioskLi5"><strong class="text-dark">Menü-Board &amp; Web/YouTube-Embed:</strong> Digitales Menü-Board nach der 3×5-Regel mit Deko-Grafiken sowie Einbettung von Webseiten oder YouTube-Videos.</li>
+            <li data-i18n-html="surface.kioskLi6"><strong class="text-dark">Multi-Screen Synchronisation:</strong> Mehrere Displays schalten sekundengenau synchron um – steuerbar nach Datum, Uhrzeit und Wochentagen.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 <!-- HARDWARE-SUPPORT & PLUGINS SEKTION -->
@@ -326,7 +353,7 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
           </div>
           <h3 class="h5 fw-bold mb-3" data-i18n="hw.c1Title">Protokoll-Unterstützung</h3>
           <ul class="text-muted-pevo ps-3 mb-0 d-flex flex-column gap-2">
-            <li data-i18n-html="hw.c1Li1"><strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong></li>
+            <li data-i18n-html="hw.c1Li1"><strong>EEBUS</strong>, <strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong></li>
             <li data-i18n-html="hw.c1Li2"><strong>Modbus-RTU</strong> direkt bis zu vier seriellen USB-RS485 Adaptern auf verschiedenen Bus-Systemen</li>
             <li data-i18n-html="hw.c1Li3">Integrierter <strong>Modbus-TCP-Proxy</strong></li>
             <li data-i18n-html="hw.c1Li4">Erweiterbar auf bis zu <strong>127 Buslinien</strong> via USB-Hub</li>
@@ -347,11 +374,11 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
             <li data-i18n-html="hw.c2Li1">Komplette <strong>Sofar Solar</strong> WR-Palette (String- &amp; Hybrid-Wechselrichter)</li>
           </ul>
 
-          <p class="fw-semibold text-dark mb-2" data-i18n="hw.c2Planned">In Planung:</p>
-          <ul class="text-muted-pevo ps-3 mb-0">
-            <li>Huawei</li>
-            <li>Fronius</li>
-            <li data-i18n="hw.c2LiMore">SolarEdge &amp; weitere</li>
+          <ul class="text-muted-pevo ps-3 mb-0 d-flex flex-column gap-1">
+            <li data-i18n-html="hw.c2Li2"><strong>Fronius</strong>, <strong>Huawei</strong> &amp; <strong>SolarEdge</strong></li>
+            <li data-i18n-html="hw.c2Li3"><strong>SMA</strong>, <strong>Kostal</strong> &amp; <strong>Sungrow</strong></li>
+            <li data-i18n-html="hw.c2Li4"><strong>GoodWe</strong>, <strong>Deye</strong> &amp; <strong>Victron</strong></li>
+            <li data-i18n-html="hw.c2Li5"><strong>Hoymiles</strong> &amp; <strong>SAX Power</strong> (AC-Speicher)</li>
           </ul>
         </div>
       </div>
@@ -375,6 +402,22 @@ Die Produktionsvorhersage (Forecasting) wird durch die Analyse des aktuellen Ist
           </ul>
         </div>
       </div>
+    </div>
+
+    <!-- EEBUS Support Highlight -->
+    <div class="card card-pevo shadow-sm p-4 mt-4 bg-white">
+      <div class="mb-2">
+        <span class="badge bg-primary-subtle text-primary border border-primary-subtle" data-i18n="hw.eebusBadge">EEBUS SHIP / SPINE</span>
+      </div>
+      <h3 class="h5 fw-bold mb-2" data-i18n="hw.eebusTitle">Vollständiger EEBUS-Support</h3>
+      <p class="text-muted-pevo mb-3" data-i18n-html="hw.eebusText">
+        PEVO EMS spricht ab sofort nativ <strong>EEBUS (SHIP/SPINE)</strong> – den offenen Industriestandard für die vernetzte Energiewende. Verbinden Sie Wärmepumpen, Wallboxen und Smart Meter Gateways (z.&nbsp;B. PPC) direkt und 100&nbsp;% lokal über Ihr Heimnetzwerk – ganz ohne Cloud oder zusätzliche Zwischenzähler.
+      </p>
+      <ul class="text-muted-pevo ps-3 mb-0 d-flex flex-column gap-2">
+        <li data-i18n-html="hw.eebusLi1"><strong>§ 14a EnWG &amp; § 9 EEG bereit:</strong> Direkte Kommunikation mit Steuerboxen und Smart Meter Gateways für netzdienliche Leistungsbegrenzung inklusive Failsafe-Schutz.</li>
+        <li data-i18n-html="hw.eebusLi2"><strong>Maximale Eigenverbrauchs-Optimierung:</strong> PV-Überschusssteuerung für Wärmepumpen (Kompressor-Flexibilität &amp; Leistungsregelung) und Wallboxen.</li>
+        <li data-i18n-html="hw.eebusLi3"><strong>Einfache Inbetriebnahme:</strong> Automatische EEBUS-Gerätesuche im lokalen Netzwerk und 1-Klick-SKI-Pairing direkt in der PEVO-Weboberfläche.</li>
+      </ul>
     </div>
 
     <!-- Hinweis auf EVCC & Mitmachen -->

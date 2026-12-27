@@ -76,7 +76,16 @@
     "li1": "<strong class=\"text-dark\">Struktur:</strong> Durchgängig mehrstufig ausklappbare Menüsteuerung.",
     "li2": "<strong class=\"text-dark\">Flexibilität:</strong> Bestehende Regeln inklusive aller Optionen kopieren und per Drag-and-Drop sortieren.",
     "li3": "<strong class=\"text-dark\">Direktzugriff:</strong> Regelgruppen erstellen und auf dem Startbildschirm bequem als Ein-/Ausschalter nutzen.",
-    "li4": "<strong class=\"text-dark\">Transparenz:</strong> Sämtliche Regel-Konfiguration liegt auf dem PEVO-Server im übersichtlichen YAML-Format vor – jederzeit direkt im Klartext lesbar und nachvollziehbar."
+    "li4": "<strong class=\"text-dark\">Transparenz:</strong> Sämtliche Regel-Konfiguration liegt auf dem PEVO-Server im übersichtlichen YAML-Format vor – jederzeit direkt im Klartext lesbar und nachvollziehbar.",
+    "kioskBadge": "Multi-Screen Kiosk & Webadmin",
+    "kioskTitle": "Ausgebautes Public Display System (10 Ansichts-Typen)",
+    "kioskSubtitle": "Verwalten Sie beliebig viele Informationsbildschirme (Empfangshalle, Kantine, Technikraum, Schule) zentral im PEVO Webadmin – mit eigenem URL-Kürzel, Zeitplänen, automatischem Tag-/Nacht-Modus und Live-Platzhaltern.",
+    "kioskLi1": "<strong class=\"text-dark\">Live-Energiefluss &amp; PV-Dashboard:</strong> Animierter Tag-/Nacht-Energiefluss, 5-Minuten-Verlaufskurven, Prognosen und Monats-/Jahresbalken.",
+    "kioskLi2": "<strong class=\"text-dark\">Kreisdiagramme &amp; Öko-Bilanz:</strong> MPPT-Anteile, Verbrauchermix, Eigenverbrauch, Autarkiegrad sowie 10 Öko-Vektorgrafiken (CO₂, Bäume, E-Auto).",
+    "kioskLi3": "<strong class=\"text-dark\">Wetter- &amp; Solarprognose-Widget:</strong> Lokales 3-Tages-Wetter mit Ertragsschätzung und animiertem Wetter-Layer (Sonne, Regen, Schnee, Nebel).",
+    "kioskLi4": "<strong class=\"text-dark\">PDF-Viewer, Fotos &amp; Tabellen:</strong> Mehrseitige PDFs, Vollbild-Fotos mit Live-Daten-Overlay sowie freie Infotexte und Excel-Tabellen.",
+    "kioskLi5": "<strong class=\"text-dark\">Menü-Board &amp; Web/YouTube-Embed:</strong> Digitales Menü-Board nach der 3×5-Regel mit Deko-Grafiken sowie Einbettung von Webseiten oder YouTube-Videos.",
+    "kioskLi6": "<strong class=\"text-dark\">Multi-Screen Synchronisation:</strong> Mehrere Displays schalten sekundengenau synchron um – steuerbar nach Datum, Uhrzeit und Wochentagen."
   },
   "hw": {
     "badge": "Kompatibilität & Schnittstellen",
@@ -84,7 +93,7 @@
     "subtitle": "PEVO unterstützt gängige Industriestandards und bietet dedizierte Plugins für Wechselrichter und Smart-Meter – modular erweiterbar durch die Community.",
     "c1Badge": "Schnittstellen",
     "c1Title": "Protokoll-Unterstützung",
-    "c1Li1": "<strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong>",
+    "c1Li1": "<strong>EEBUS</strong>, <strong>HTTP</strong>, <strong>MQTT</strong> &amp; <strong>Modbus-TCP</strong>",
     "c1Li2": "<strong>Modbus-RTU</strong> direkt bis zu vier seriellen USB-RS485 Adaptern auf verschiedenen Bus-Systemen",
     "c1Li3": "Integrierter <strong>Modbus-TCP-Proxy</strong>",
     "c1Li4": "Erweiterbar auf bis zu <strong>127 Buslinien</strong> via USB-Hub",
@@ -92,8 +101,6 @@
     "c2Title": "Wechselrichter-Plugins",
     "c2Supported": "Bereits unterstützt:",
     "c2Li1": "Komplette <strong>Sofar Solar</strong> WR-Palette (String- &amp; Hybrid-Wechselrichter)",
-    "c2Planned": "In Planung:",
-    "c2LiMore": "SolarEdge & weitere",
     "c3Badge": "Zähler/Messung & Schalter",
     "c3Title": "Messung-/Relais Plugins",
     "c3Text": "Unterstützte Zähler/Relais für Produktion, Import/Export und Verbrauch:",
@@ -103,7 +110,17 @@
     "c3Li4": "<strong>Chint DTSU 666</strong>",
     "c3Li5": "<strong>Eastron SDM 630 RTU</strong> (MID-zugelassen)",
     "evccNote": "<strong>Wallboxen &amp; E-Autos:</strong> Über das integrierte <a href=\"#evcc\" class=\"text-primary text-decoration-none fw-semibold\">EVCC</a> werden zusätzlich hunderte Wallboxen und Fahrzeuge direkt unterstützt. Dein Gerät fehlt? Im Bereich <a href=\"#mitmachen\" class=\"text-primary text-decoration-none fw-semibold\">Mitmachen</a> erfährst du, wie du eigene Plugins beisteuern kannst.",
-    "evccBtn": "Eigenes Plugin entwickeln"
+    "evccBtn": "Eigenes Plugin entwickeln",
+    "eebusBadge": "EEBUS SHIP / SPINE",
+    "eebusTitle": "Vollständiger EEBUS-Support",
+    "eebusText": "PEVO EMS spricht ab sofort nativ <strong>EEBUS (SHIP/SPINE)</strong> – den offenen Industriestandard für die vernetzte Energiewende. Verbinden Sie Wärmepumpen, Wallboxen und Smart Meter Gateways (z.&nbsp;B. PPC) direkt und 100&nbsp;% lokal über Ihr Heimnetzwerk – ganz ohne Cloud oder zusätzliche Zwischenzähler.",
+    "eebusLi1": "<strong>§ 14a EnWG &amp; § 9 EEG bereit:</strong> Direkte Kommunikation mit Steuerboxen und Smart Meter Gateways für netzdienliche Leistungsbegrenzung inklusive Failsafe-Schutz.",
+    "eebusLi2": "<strong>Maximale Eigenverbrauchs-Optimierung:</strong> PV-Überschusssteuerung für Wärmepumpen (Kompressor-Flexibilität &amp; Leistungsregelung) und Wallboxen.",
+    "eebusLi3": "<strong>Einfache Inbetriebnahme:</strong> Automatische EEBUS-Gerätesuche im lokalen Netzwerk und 1-Klick-SKI-Pairing direkt in der PEVO-Weboberfläche.",
+    "c2Li2": "<strong>Fronius</strong>, <strong>Huawei</strong> &amp; <strong>SolarEdge</strong>",
+    "c2Li3": "<strong>SMA</strong>, <strong>Kostal</strong> &amp; <strong>Sungrow</strong>",
+    "c2Li4": "<strong>GoodWe</strong>, <strong>Deye</strong> &amp; <strong>Victron</strong>",
+    "c2Li5": "<strong>Hoymiles</strong> &amp; <strong>SAX Power</strong> (AC-Speicher)"
   },
   "evcc": {
     "badge": "Nahtlose Wallbox-Steuerung",
@@ -292,6 +309,24 @@
       "category": "Selbstbauertagung",
       "title": "PEVO wird an der Selbstbauertagung in Olten offiziell vorgestellt.",
       "text": "<a href='https://vese.ch'>Link zur Tagung</a>"
+    },
+    {
+      "date": "Dezember 2026",
+      "category": "Schnittstellen",
+      "title": "Vollständiger EEBUS-Support (SHIP/SPINE) integriert",
+      "text": "PEVO EMS verbindet Wärmepumpen, Wallboxen und Smart Meter Gateways (z.&nbsp;B. PPC) ab sofort nativ und 100&nbsp;% lokal über EEBUS – inklusive §&nbsp;14a EnWG &amp; §&nbsp;9 EEG Netzlimit-Steuerung, Failsafe-Schutz und automatischer mDNS-Gerätesuche."
+    },
+    {
+      "date": "Dezember 2026",
+      "category": "Hardware",
+      "title": "12 Wechselrichter- & AC-Speicher-Treiber integriert",
+      "text": "PEVO EMS unterstützt ab sofort 12 Hersteller-Familien direkt out-of-the-box: Sofar Solar, Fronius, Huawei, SolarEdge, SMA, Kostal, Sungrow, GoodWe, Deye, Victron, Hoymiles und SAX Power (inkl. offenem AC-Batterie-Template)."
+    },
+    {
+      "date": "Dezember 2026",
+      "category": "Public Display",
+      "title": "Multi-Screen Kiosk-System mit 10 Ansichts-Typen",
+      "text": "Das integrierte Public Display wurde massiv ausgebaut: Multi-Screen-Synchronisation, animierter Live-Energiefluss, Kreisdiagramme, Öko-Bilanz, 3-Tages-Wetter-Widget, PDF-Viewer, Menü-Board und Zeitpläne – komplett im Webadmin konfigurierbar."
     }
   ]
 }
