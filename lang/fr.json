@@ -107,8 +107,8 @@
     "c3Li1": "<strong>Shelly 3EM + Relais</strong> (Gen 2)",
     "c3Li2": "<strong>Shelly 3 Pro + module relais</strong> (Gen 3)",
     "c3Li3": "<strong>Shelly Relais Pro</strong> (Gen 3)",
-    "c3Li4": "<strong>Chint DTSU 666</strong>",
-    "c3Li5": "<strong>Eastron SDM 630 RTU</strong> (certifié MID)",
+    "c3Li4": "<strong>Janitza</strong> (UMG 96/511/604) &amp; <strong>Siemens</strong> (PAC1600/2200)",
+    "c3Li5": "<strong>Eastron SDM630/120</strong>, <strong>Chint</strong>, <strong>ABB</strong>, <strong>Carlo Gavazzi</strong>, <strong>Socomec</strong>, <strong>Phoenix Contact</strong>, <strong>Weidmüller</strong>, <strong>HomeWizard</strong>, <strong>Tasmota</strong>, <strong>myStrom</strong>, <strong>gPlug</strong>, <strong>whatwatt</strong> &amp; <strong>DSMR</strong>",
     "evccNote": "<strong>Bornes de recharge &amp; VE :</strong> Grâce à <a href=\"#evcc\" class=\"text-primary text-decoration-none fw-semibold\">EVCC</a> intégré, des centaines de bornes et véhicules supplémentaires sont directement compatibles. Votre appareil manque ? Découvrez dans la section <a href=\"#mitmachen\" class=\"text-primary text-decoration-none fw-semibold\">Contribuer</a> comment proposer vos propres plugins.",
     "evccBtn": "Développer son propre plugin",
     "eebusBadge": "EEBUS SHIP / SPINE",
@@ -305,12 +305,6 @@
       "text": "Les courbes de charge des compteurs MID sont traitées directement – y compris la création de factures PDF en un clic. L'électricité PV et celle de la batterie peuvent être tarifées différemment.<br><br> Exemple de <a href='pdf/ZEV_Rechnung_Einlegerwohnung_0bb432f8-7fe9-11f0-905d-8bbc69c02d0d_Q4_2026_prov.pdf'>facture RCP</a> générée"
     },
     {
-      "date": "28.11.2026",
-      "category": "Journée autoconstruction",
-      "title": "PEVO sera officiellement présenté lors de la journée d'autoconstruction à Olten.",
-      "text": "<a href='https://vese.ch'>Lien vers l'événement</a>"
-    },
-    {
       "date": "Décembre 2026",
       "category": "Interfaces",
       "title": "Support EEBUS complet (SHIP/SPINE) intégré",
@@ -327,6 +321,12 @@
       "category": "Écran Kiosque",
       "title": "Système Kiosque Multi-Écrans avec 10 types d'affichage",
       "text": "L'écran public intégré a été massivement enrichi : synchronisation multi-écrans, flux d'énergie animé, diagrammes circulaires, éco-bilan, widget météo 3 jours, lecteur PDF, tableau de menu et horaires – entièrement configurable dans le Webadmin."
+    },
+    {
+      "date": "Décembre 2026",
+      "category": "Compteurs",
+      "title": "Plus de 20 nouveaux plugins de compteurs intelligents",
+      "text": "PEVO EMS prend désormais en charge une vaste gamme de compteurs et prises connectées : Shelly (Gen 1–3, 3EM, Pro), Eastron (SDM630, SDM120), Chint DTSU666, Janitza (UMG 96/511/604), Siemens (PAC1600/2200), Carlo Gavazzi, ABB B23, Phoenix Contact, Socomec, Weidmüller, HomeWizard, Tasmota, myStrom, gPlug, whatwatt Go, Wattling et DSMR."
     }
   ]
 }
